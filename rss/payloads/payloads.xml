@@ -521,10 +521,10 @@
       <pubDate>Source-Fixe</pubDate>
     </item>
     <item>
-      <title>Ps5Debug-Ng V1.3.2</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.2/ps5debug-NG_v1.3.2.elf</link>
+      <title>Ps5Debug-Ng V1.3.3</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.3/ps5debug-NG_v1.3.3.elf</link>
       <description>Next generation debugger payload for PS5.</description>
-      <pubDate>1.3.2</pubDate>
+      <pubDate>1.3.3</pubDate>
     </item>
     <item>
       <title>Ps5-Fw-Spoof</title>

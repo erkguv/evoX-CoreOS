@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.11.29-1523)
+### 🚀 Synthèse de la mise à jour (v2026.11.29-2352)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -108,7 +108,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ghost-toothAPI.elf`
   * `pad2c_v2.1.0.elf`
   * `AnyPad-PS5_v0.6.0.elf`
-  * `ps5debug-NG_v1.3.2.elf`
+  * `ps5debug-NG_v1.3.3.elf`
   * `ps5-fw-spoof.elf`
   * `ps5-self-pager-system-common-lib.elf`
   * `ps5-self-pager-game.elf`

@@ -1,5 +1,9 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 29/11/2026 à 23:52
+* **PAYLOADS**
+  * `Ps5Debug-Ng V1.3.3` (1.3.3) - *Nouveau*
+
 ## Build du 29/11/2026 à 06:01
 * **PAYLOADS**
   * `Pldmgr V0.6.4` (v0.6.4) - *Nouveau*
