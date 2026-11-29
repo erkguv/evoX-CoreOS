@@ -22,14 +22,14 @@
       "checksum": "cc6a464ceaa23472cc35d557efe60a5fc3f8ebd46cf1a84790c04a2be9c5bee1"
     },
     {
-      "name": "Pldmgr V0.6.3",
-      "filename": "pldmgr_v0.6.3.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.3/pldmgr_v0.6.3.elf",
-      "local_path": "payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.3/pldmgr_v0.6.3.elf",
+      "name": "Pldmgr V0.6.4",
+      "filename": "pldmgr_v0.6.4.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.4/pldmgr_v0.6.4.elf",
+      "local_path": "payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.4/pldmgr_v0.6.4.elf",
       "description": "Interface d",
-      "version": "v0.6.3",
+      "version": "v0.6.4",
       "category": "PS5 HEN Loader",
-      "checksum": "2a42054fd9725e1d9595ff4add95abc30e5b49446fcdcb96c06775a376a841c4"
+      "checksum": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528"
     },
     {
       "name": "Pizza-Hen V2.00",

@@ -623,10 +623,10 @@
       <pubDate>v0.1.7-abc3b82</pubDate>
     </item>
     <item>
-      <title>[Payloads] Pldmgr V0.6.3</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.3/pldmgr_v0.6.3.elf</link>
+      <title>[Payloads] Pldmgr V0.6.4</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.4/pldmgr_v0.6.4.elf</link>
       <description>Interface d</description>
-      <pubDate>v0.6.3</pubDate>
+      <pubDate>v0.6.4</pubDate>
     </item>
     <item>
       <title>[Payloads] Pizza-Hen V2.00</title>
@@ -1110,9 +1110,9 @@
     </item>
     <item>
       <title>[Applications] Ppsa99000</title>
-      <link>https://github.com/darkxex/ProsperoStore/releases/download/v1.000.120/PPSA99000.zip</link>
+      <link>https://github.com/darkxex/ProsperoStore/releases/download/v1.000.121/PPSA99000.zip</link>
       <description>homebrew store</description>
-      <pubDate>v1.000.120</pubDate>
+      <pubDate>v1.000.121</pubDate>
     </item>
   </channel>
 </rss>

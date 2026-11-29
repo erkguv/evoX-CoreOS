@@ -1,5 +1,11 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 29/11/2026 à 06:01
+* **PAYLOADS**
+  * `Pldmgr V0.6.4` (v0.6.4) - *Nouveau*
+* **APPS**
+  * `Ppsa99000` (v1.000.121) - *Mise à jour (Précédent: v1.000.120)*
+
 ## Build du 28/11/2026 à 19:45
 * **PAYLOADS**
   * `Ps5Library-Agent` (v0.2.109) - *Mise à jour (Précédent: v0.2.92)*
