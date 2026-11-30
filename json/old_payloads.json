@@ -854,7 +854,7 @@
             "description": "Connect your Bluetooth controllers to your PS5 console.",
             "version": "Source-Fixe",
             "category": "PS5 Pad Utility",
-            "checksum": "add087c8028e23a0ebbc078b5385ab6fe07cfbc4d72900618cf96bb85869f4a5"
+            "checksum": "9ae6b24102f26749b618e09bce7d77f52ab02fcc8cd9bba6234f4f8a14acd305"
         },
         {
             "name": "Ps5Debug-Ng V1.3.3",
