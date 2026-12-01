@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.11.30-0643)
+### 🚀 Synthèse de la mise à jour (v2026.12.01-0123)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -125,7 +125,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `Chukei_DNS_v0.9.0.elf`
   * `etaHEN_v2.5B.bin`
   * `PS5_Unified_Autoloader_v0.1.7-abc3b82.elf`
-  * `pldmgr_v0.6.4.elf`
+  * `pldmgr_v0.6.5.elf`
   * `PIZZA-HEN_v2.00.elf`
   * `onionHEN_v0.9.0.elf`
   * `etaHEN-2.6B.bin`
@@ -206,8 +206,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA97358-EvoX.zip`
   * `PPSA97358.zip`
   * `castation-0.4.0.zip`
-  * `Porpoise-4.5-source.zip`
-  * `Porpoise-4.5.zip`
+  * `Porpoise-5.0.zip`
+  * `Source-Code-Porpoise-5.0.zip`
   * `PPSA19111.zip`
   * `PPSA99666.zip`
   * `PPSA99808.zip`

@@ -623,10 +623,10 @@
       <pubDate>v0.1.7-abc3b82</pubDate>
     </item>
     <item>
-      <title>[Payloads] Pldmgr V0.6.4</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.4/pldmgr_v0.6.4.elf</link>
+      <title>[Payloads] Pldmgr V0.6.5</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.5/pldmgr_v0.6.5.elf</link>
       <description>Interface d</description>
-      <pubDate>v0.6.4</pubDate>
+      <pubDate>v0.6.5</pubDate>
     </item>
     <item>
       <title>[Payloads] Pizza-Hen V2.00</title>
@@ -983,16 +983,16 @@
       <pubDate>v0.4.0</pubDate>
     </item>
     <item>
-      <title>[Applications] Porpoise-4.5-Source</title>
-      <link>https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v4.5/Porpoise-4.5-source.zip</link>
+      <title>[Applications] Porpoise-5.0</title>
+      <link>https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.0/Porpoise-5.0.zip</link>
       <description>GameCube and Wii Dolphin emu for ps5</description>
-      <pubDate>v4.5</pubDate>
+      <pubDate>v5.0</pubDate>
     </item>
     <item>
-      <title>[Applications] Porpoise-4.5</title>
-      <link>https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v4.5/Porpoise-4.5.zip</link>
+      <title>[Applications] Source-Code-Porpoise-5.0</title>
+      <link>https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.0/Source-Code-Porpoise-5.0.zip</link>
       <description>GameCube and Wii Dolphin emu for ps5</description>
-      <pubDate>v4.5</pubDate>
+      <pubDate>v5.0</pubDate>
     </item>
     <item>
       <title>[Applications] Ppsa19111</title>

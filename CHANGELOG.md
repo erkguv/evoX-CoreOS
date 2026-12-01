@@ -1,5 +1,12 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 01/12/2026 à 01:23
+* **PAYLOADS**
+  * `Pldmgr V0.6.5` (v0.6.5) - *Nouveau*
+* **APPS**
+  * `Porpoise-5.0` (v5.0) - *Nouveau*
+  * `Source-Code-Porpoise-5.0` (v5.0) - *Nouveau*
+
 ## Build du 29/11/2026 à 23:52
 * **PAYLOADS**
   * `Ps5Debug-Ng V1.3.3` (1.3.3) - *Nouveau*

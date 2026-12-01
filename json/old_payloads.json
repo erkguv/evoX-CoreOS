@@ -854,7 +854,7 @@
             "description": "Connect your Bluetooth controllers to your PS5 console.",
             "version": "Source-Fixe",
             "category": "PS5 Pad Utility",
-            "checksum": "9ae6b24102f26749b618e09bce7d77f52ab02fcc8cd9bba6234f4f8a14acd305"
+            "checksum": "2ed3b2e5599e3439ef2a4a99134e3b06d3337661dc176b2ce07051278f7ee4ec"
         },
         {
             "name": "Ps5Debug-Ng V1.3.3",
@@ -1027,14 +1027,14 @@
             "checksum": "cc6a464ceaa23472cc35d557efe60a5fc3f8ebd46cf1a84790c04a2be9c5bee1"
         },
         {
-            "name": "Pldmgr V0.6.4",
-            "filename": "pldmgr_v0.6.4.elf",
-            "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.4/pldmgr_v0.6.4.elf",
-            "local_path": "payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.4/pldmgr_v0.6.4.elf",
+            "name": "Pldmgr V0.6.5",
+            "filename": "pldmgr_v0.6.5.elf",
+            "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.5/pldmgr_v0.6.5.elf",
+            "local_path": "payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.5/pldmgr_v0.6.5.elf",
             "description": "Interface d",
-            "version": "v0.6.4",
+            "version": "v0.6.5",
             "category": "PS5 HEN Loader",
-            "checksum": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528"
+            "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d"
         },
         {
             "name": "Pizza-Hen V2.00",
