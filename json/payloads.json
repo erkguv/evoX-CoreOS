@@ -675,7 +675,7 @@
       "description": "Drakmor",
       "version": "1.16-ng-stable",
       "category": "PS5 Server",
-      "checksum": "fba508465a8c892882e88e2834ac2b6c445583b81629257764725528f3f5fd6a"
+      "checksum": "6f13d230916f5278d0a348f767531e1a7ad9a81b410bbb27160d294615bf4b14"
     },
     {
       "name": "Ps5-Ezremote-Client V2.22",
@@ -854,7 +854,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "2ed3b2e5599e3439ef2a4a99134e3b06d3337661dc176b2ce07051278f7ee4ec"
+      "checksum": "4e70ac10b217cd6a971efe18f0ac20f8df95aeb9163873f8e518f11d93042e02"
     },
     {
       "name": "Ps5Debug-Ng V1.3.3",
@@ -994,7 +994,7 @@
       "description": "Un serveur DNS ultra-léger et rapide idéal pour rediriger les requêtes de la console vers votre hôte local d",
       "version": "0.4",
       "category": "PS5 Dns",
-      "checksum": "aa7e9d94e32ef866e40844146330028329f8a8a529244e2ecc319ff9d8b0f5f9"
+      "checksum": "3843adb55e6a29fc20eb36f3d89d47341d8f0daf0f5f3a28202307036ede7180"
     },
     {
       "name": "Chukei Dns V0.9.0",

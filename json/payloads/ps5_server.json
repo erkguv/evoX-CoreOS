@@ -79,7 +79,7 @@
       "description": "Drakmor",
       "version": "1.16-ng-stable",
       "category": "PS5 Server",
-      "checksum": "fba508465a8c892882e88e2834ac2b6c445583b81629257764725528f3f5fd6a"
+      "checksum": "6f13d230916f5278d0a348f767531e1a7ad9a81b410bbb27160d294615bf4b14"
     },
     {
       "name": "Ps5-Ezremote-Client V2.22",
@@ -102,14 +102,14 @@
       "checksum": "0563ed163a921dd9d2fe8bb5e12ab60c28f9175cc1cb2f718a389213cecca807"
     },
     {
-      "name": "Ps5Upload V13.0.15",
-      "filename": "ps5upload_v13.0.15.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ps5upload/v13.0.15/ps5upload_v13.0.15.elf",
-      "local_path": "payloads/ps5_server/ps5upload/v13.0.15/ps5upload_v13.0.15.elf",
+      "name": "Ps5Upload V13.0.17",
+      "filename": "ps5upload_v13.0.17.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ps5upload/v13.0.17/ps5upload_v13.0.17.elf",
+      "local_path": "payloads/ps5_server/ps5upload/v13.0.17/ps5upload_v13.0.17.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v13.0.15",
+      "version": "v13.0.17",
       "category": "PS5 Server",
-      "checksum": "52d03e0bea9fb81c6b9d6bf8bb6e7714cee55021971d8690442d530e1fd6eab7"
+      "checksum": "2a9bdd7081555db0c8d5921b1d60ec79ef4c04dd4781e4d65824a844d7a8a6b4"
     },
     {
       "name": "Airpsx V0.19",
