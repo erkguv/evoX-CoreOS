@@ -32,14 +32,14 @@
       "checksum": "9c1b242eaed3704ef18be45d001a2c4ebf2d9222cfe3cbb0f0c3db33309abac9"
     },
     {
-      "name": "Kstuff-A53 Sonic V1.4",
-      "filename": "kstuff-a53_SoNic_v1.4.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_kstuff/kstuff-a53_SoNic/1.4/kstuff-a53_SoNic_v1.4.elf",
-      "local_path": "payloads/ps5_kstuff/kstuff-a53_SoNic/1.4/kstuff-a53_SoNic_v1.4.elf",
+      "name": "Kstuff-A53 Sonic Vkstuffbackport",
+      "filename": "kstuff-a53_SoNic_vkstuffbackport.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_kstuff/kstuff-a53_SoNic/kstuffbackport/kstuff-a53_SoNic_vkstuffbackport.elf",
+      "local_path": "payloads/ps5_kstuff/kstuff-a53_SoNic/kstuffbackport/kstuff-a53_SoNic_vkstuffbackport.elf",
       "description": "SoNic variant of kstuff-a53.",
-      "version": "1.4",
+      "version": "kstuff+backport",
       "category": "PS5 Kstuff",
-      "checksum": "675bef691b1bd1ee14956409aa3947ef9fd52dc36034dbd18d7c55d469e08d23"
+      "checksum": "b82a95d9bbb9de067d90d0ec36efb912f9d0b0340fe8cfb7cf2d5c727d5d0310"
     },
     {
       "name": "Actremotelink Pin Notify V2.0",
@@ -854,7 +854,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "88f2f5fa5ad54deb74dd4afdf9e24644e81894e79344b556dd9ad65ea6ff6557"
+      "checksum": "c0a3a0d9a04ae73481bdca66b82d60a3de4fbbcea4243129e8b47795efca7201"
     },
     {
       "name": "Ps5Debug-Ng V1.3.3",

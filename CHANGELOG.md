@@ -1,5 +1,9 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 04/12/2026 à 20:31
+* **PAYLOADS**
+  * `Kstuff-A53 Sonic Vkstuffbackport` (kstuff+backport) - *Nouveau*
+
 ## Build du 04/12/2026 à 07:40
 * **PAYLOADS**
   * `Ps5-Romm V1.4.5` (v1.4.5) - *Nouveau*

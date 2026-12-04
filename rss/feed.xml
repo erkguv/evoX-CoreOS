@@ -23,10 +23,10 @@
       <pubDate>1.2-dr-test1</pubDate>
     </item>
     <item>
-      <title>[Payloads] Kstuff-A53 Sonic V1.4</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_kstuff/kstuff-a53_SoNic/1.4/kstuff-a53_SoNic_v1.4.elf</link>
+      <title>[Payloads] Kstuff-A53 Sonic Vkstuffbackport</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_kstuff/kstuff-a53_SoNic/kstuffbackport/kstuff-a53_SoNic_vkstuffbackport.elf</link>
       <description>SoNic variant of kstuff-a53.</description>
-      <pubDate>1.4</pubDate>
+      <pubDate>kstuff+backport</pubDate>
     </item>
     <item>
       <title>[Payloads] Actremotelink Pin Notify V2.0</title>

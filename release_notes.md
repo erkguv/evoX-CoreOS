@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.04-0740)
+### 🚀 Synthèse de la mise à jour (v2026.12.04-2031)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -25,7 +25,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `kstuff_EchoStretch_v1.6.7.elf`
   * `kstuff-lite_EchoStretch_v1.11.elf`
   * `kstuff-lite_drakmor_v1.2-dr-test1.elf`
-  * `kstuff-a53_SoNic_v1.4.elf`
+  * `kstuff-a53_SoNic_vkstuffbackport.elf`
   * `actremotelink_pin_notify_v2.0.elf`
   * `actremotelink_agent_v2.0.elf`
   * `CheatRunner_v0.18.elf`
