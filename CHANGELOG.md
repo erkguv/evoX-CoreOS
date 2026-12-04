@@ -1,5 +1,11 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 04/12/2026 à 07:40
+* **PAYLOADS**
+  * `Ps5-Romm V1.4.5` (v1.4.5) - *Nouveau*
+  * `Pad2C V2.2.0` (v2.2.0) - *Nouveau*
+  * `Onionhen V1.0.0-Beta2` (v1.0.0-beta2) - *Nouveau*
+
 ## Build du 01/12/2026 à 01:23
 * **PAYLOADS**
   * `Pldmgr V0.6.5` (v0.6.5) - *Nouveau*

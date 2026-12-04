@@ -508,14 +508,14 @@
       "checksum": "4a0250329e63b376f620511c4b6e2c6a2eb959e056824abde27947bf53f07b59"
     },
     {
-      "name": "Ps5-Romm V1.4.4",
-      "filename": "ps5-romm_v1.4.4.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_emulator/ps5-romm/v1.4.4/ps5-romm_v1.4.4.elf",
-      "local_path": "payloads/ps5_emulator/ps5-romm/v1.4.4/ps5-romm_v1.4.4.elf",
+      "name": "Ps5-Romm V1.4.5",
+      "filename": "ps5-romm_v1.4.5.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_emulator/ps5-romm/v1.4.5/ps5-romm_v1.4.5.elf",
+      "local_path": "payloads/ps5_emulator/ps5-romm/v1.4.5/ps5-romm_v1.4.5.elf",
       "description": "ps5-romm for ps5",
-      "version": "v1.4.4",
+      "version": "v1.4.5",
       "category": "PS5 Emulator",
-      "checksum": "e8d8cc812c593b23e4733d0e5052e088b0b4d63c73a42eec90cad32e954dd8d3"
+      "checksum": "18b1683ec408a5541380b7ee203959969f8c3d45dfbfc93887fddf422cc99cb7"
     },
     {
       "name": "Phu-Sandbox.Exit V1.0",
@@ -837,14 +837,14 @@
       "checksum": "744277a72a268871284ad3b91565968df06c57c0acdabd921c8712e6de731f99"
     },
     {
-      "name": "Pad2C V2.1.0",
-      "filename": "pad2c_v2.1.0.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_pad_utility/pad2c/v2.1.0/pad2c_v2.1.0.elf",
-      "local_path": "payloads/ps5_pad_utility/pad2c/v2.1.0/pad2c_v2.1.0.elf",
+      "name": "Pad2C V2.2.0",
+      "filename": "pad2c_v2.2.0.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_pad_utility/pad2c/v2.2.0/pad2c_v2.2.0.elf",
+      "local_path": "payloads/ps5_pad_utility/pad2c/v2.2.0/pad2c_v2.2.0.elf",
       "description": "Use the 8BitDo Ultimate 2C Wireless controller on a jailbroken PS5 as a second DualSense, through its 2.4G USB dongle - no Bluetooth.",
-      "version": "v2.1.0",
+      "version": "v2.2.0",
       "category": "PS5 Pad Utility",
-      "checksum": "876dbb00fb118c9aef30152d60e0e2c9eda3e3746b6e880293f86ff29ac6c4b1"
+      "checksum": "0a05fab160a53cc19e7e46e1f365eec55c38ae9f8019159091787b75d7722562"
     },
     {
       "name": "Anypad-Ps5 V0.6.0",
@@ -854,7 +854,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "c15b10e56dd6c167241878743ff3541e38cdfa18ccbd430d7f65ba89af8a3cc4"
+      "checksum": "88f2f5fa5ad54deb74dd4afdf9e24644e81894e79344b556dd9ad65ea6ff6557"
     },
     {
       "name": "Ps5Debug-Ng V1.3.3",
@@ -1047,14 +1047,14 @@
       "checksum": "8535d399612d61c50a528b2ae416f2fc3ccfb7480296df99c17302583fb3e345"
     },
     {
-      "name": "Onionhen V0.9.0",
-      "filename": "onionHEN_v0.9.0.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v0.9.0/onionHEN_v0.9.0.elf",
-      "local_path": "payloads/ps5_hen_loader/onionHEN/v0.9.0/onionHEN_v0.9.0.elf",
+      "name": "Onionhen V1.0.0-Beta2",
+      "filename": "onionHEN_v1.0.0-beta2.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta2/onionHEN_v1.0.0-beta2.elf",
+      "local_path": "payloads/ps5_hen_loader/onionHEN/v1.0.0-beta2/onionHEN_v1.0.0-beta2.elf",
       "description": "An all-in-one HEN and Toolbox for PlayStation 5.",
-      "version": "v0.9.0",
+      "version": "v1.0.0-beta2",
       "category": "PS5 HEN Loader",
-      "checksum": "1f1f7c883d5d998be1d95d7d80b718f85180f8156f257661b0f445a7c6b7c212"
+      "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922"
     },
     {
       "name": "Etahen-2.6B",

@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.03-0635)
+### 🚀 Synthèse de la mise à jour (v2026.12.04-0740)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -73,7 +73,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `snes9xPS5_v2.9.elf`
   * `genplusgxPS5_v2.2.elf`
   * `PS5X360_v1.0.2.elf`
-  * `ps5-romm_v1.4.4.elf`
+  * `ps5-romm_v1.4.5.elf`
   * `PHU-Sandbox.Exit_v1.0.elf`
   * `ps5shopappkg-dpi.elf`
   * `ps5library-agent.elf`
@@ -106,7 +106,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `OmniPad-PS5_v1.0.4-hotfix1.elf`
   * `FGG-XSense_v1.1.elf`
   * `ghost-toothAPI.elf`
-  * `pad2c_v2.1.0.elf`
+  * `pad2c_v2.2.0.elf`
   * `AnyPad-PS5_v0.6.0.elf`
   * `ps5debug-NG_v1.3.3.elf`
   * `ps5-fw-spoof.elf`
@@ -127,7 +127,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PS5_Unified_Autoloader_v0.1.7-abc3b82.elf`
   * `pldmgr_v0.6.5.elf`
   * `PIZZA-HEN_v2.00.elf`
-  * `onionHEN_v0.9.0.elf`
+  * `onionHEN_v1.0.0-beta2.elf`
   * `etaHEN-2.6B.bin`
   * `ProsperoMgr.elf`
   * `savemnt-offset-dumper_v1.0.0.elf`
