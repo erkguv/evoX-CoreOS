@@ -102,14 +102,14 @@
       "checksum": "0563ed163a921dd9d2fe8bb5e12ab60c28f9175cc1cb2f718a389213cecca807"
     },
     {
-      "name": "Ps5Upload V13.1.4",
-      "filename": "ps5upload_v13.1.4.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ps5upload/v13.1.4/ps5upload_v13.1.4.elf",
-      "local_path": "payloads/ps5_server/ps5upload/v13.1.4/ps5upload_v13.1.4.elf",
+      "name": "Ps5Upload V13.1.7",
+      "filename": "ps5upload_v13.1.7.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ps5upload/v13.1.7/ps5upload_v13.1.7.elf",
+      "local_path": "payloads/ps5_server/ps5upload/v13.1.7/ps5upload_v13.1.7.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v13.1.4",
+      "version": "v13.1.7",
       "category": "PS5 Server",
-      "checksum": "8627f93197ca6d27be4c6bf5e314ad57716b751a8e3a213e10e9aff47b9a3227"
+      "checksum": "b8d29139a03fba5c811c8bd429b449f42dcc55b858a4d62824133cceb11319de"
     },
     {
       "name": "Airpsx V0.19",
