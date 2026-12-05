@@ -1,5 +1,9 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 05/12/2026 à 06:32
+* **PAYLOADS**
+  * `Pldmgr V0.6.6` (v0.6.6) - *Nouveau*
+
 ## Build du 04/12/2026 à 20:31
 * **PAYLOADS**
   * `Kstuff-A53 Sonic Vkstuffbackport` (kstuff+backport) - *Nouveau*

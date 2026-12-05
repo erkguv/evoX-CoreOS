@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.04-2031)
+### 🚀 Synthèse de la mise à jour (v2026.12.05-0632)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -125,7 +125,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `Chukei_DNS_v0.9.0.elf`
   * `etaHEN_v2.5B.bin`
   * `PS5_Unified_Autoloader_v0.1.7-abc3b82.elf`
-  * `pldmgr_v0.6.5.elf`
+  * `pldmgr_v0.6.6.elf`
   * `PIZZA-HEN_v2.00.elf`
   * `onionHEN_v1.0.0-beta2.elf`
   * `etaHEN-2.6B.bin`
