@@ -1,5 +1,9 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 06/12/2026 à 06:13
+* **APPS**
+  * `Ppsa99000` (v1.000.122) - *Mise à jour (Précédent: v1.000.121)*
+
 ## Build du 05/12/2026 à 06:32
 * **PAYLOADS**
   * `Pldmgr V0.6.6` (v0.6.6) - *Nouveau*
