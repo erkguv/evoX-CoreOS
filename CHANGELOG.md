@@ -1,5 +1,14 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 07/12/2026 à 06:43
+* **PAYLOADS**
+  * `Web-File-Mgr-V1.15B` (v1.15b) - *Nouveau*
+  * `Wfm-7Zip-Helper` (v1.15b) - *Mise à jour (Précédent: v1.15)*
+  * `Genplusgxps5 V2.4.0` (v2.4.0) - *Nouveau*
+  * `Onionhen V1.0.0-Beta3` (v1.0.0-beta3) - *Nouveau*
+  * `Web-File-Mgr-V1.15` (ps5-web-file-manager) - *Mise à jour (Précédent: v1.15)*
+  * `Kylin-Core V2.0.0-Community-Lite` (kylin-core) - *Mise à jour (Précédent: v2.0.0-community-lite)*
+
 ## Build du 06/12/2026 à 06:13
 * **APPS**
   * `Ppsa99000` (v1.000.122) - *Mise à jour (Précédent: v1.000.121)*

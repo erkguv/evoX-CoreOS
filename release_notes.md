@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.06-2005)
+### 🚀 Synthèse de la mise à jour (v2026.12.07-0643)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -29,7 +29,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `actremotelink_pin_notify_v2.0.elf`
   * `actremotelink_agent_v2.0.elf`
   * `CheatRunner_v0.18.elf`
-  * `kylin-core_v2.0.0-community-lite.elf`
   * `A53-Kstuff-ShadowMountPlus-3in1.elf`
   * `A53-kstuff-SMP.elf`
   * `Kstuff-NG_v1.00.elf`
@@ -41,7 +40,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ps5-overlay-kus_v1.0.19.elf`
   * `BFpilot_v0.5.0.elf`
   * `lapy_jb_daemon.elf`
-  * `web-file-mgr-v1.15.elf`
+  * `web-file-mgr-v1.15b.elf`
   * `wfm-7zip-helper.elf`
   * `PS5-File-Explorer_vfile-explorer-v0.2.1.elf`
   * `ps5-fan-control_v0.3.elf`
@@ -71,7 +70,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ps5-date-time-sync_v1.0.0.elf`
   * `FGG-Unpack_v0.1.elf`
   * `snes9xPS5_v2.9.elf`
-  * `genplusgxPS5_v2.2.elf`
+  * `genplusgxPS5_v2.4.0.elf`
   * `PS5X360_v1.0.2.elf`
   * `ps5-romm_v1.4.5.elf`
   * `PHU-Sandbox.Exit_v1.0.elf`
@@ -127,7 +126,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PS5_Unified_Autoloader_v0.1.7-abc3b82.elf`
   * `pldmgr_v0.6.6.elf`
   * `PIZZA-HEN_v2.00.elf`
-  * `onionHEN_v1.0.0-beta2.elf`
+  * `onionHEN_v1.0.0-beta3.elf`
   * `etaHEN-2.6B.bin`
   * `ProsperoMgr.elf`
   * `savemnt-offset-dumper_v1.0.0.elf`
@@ -138,10 +137,12 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `web-file-mgr-v1.10.elf`
   * `web-file-mgr-v1.13-rc1.elf`
   * `web-file-mgr-v1.11b.elf`
+  * `web-file-mgr-v1.15.elf`
   * `web-file-mgr-v1.13-rc2.elf`
   * `web-file-mgr-v1.11.elf`
   * `garlic-worker_v1.5.6.elf`
   * `garlic-savemgr_v1.15-beta9.elf`
+  * `kylin-core_v2.0.0-community-lite.elf`
   * `zftpd-ps5-v1.7.0.elf`
   * `zftpd-ps5-zhttp-v1.7.0.elf`
   * `zftpd-ps5-zhttp-v1.6.0.elf`

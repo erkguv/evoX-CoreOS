@@ -71,16 +71,6 @@
       "checksum": "4ae1ea4e37b2e67d5487355ddf671f166861ed6dceea348c048ad060770c0140"
     },
     {
-      "name": "Kylin-Core V2.0.0-Community-Lite",
-      "filename": "kylin-core_v2.0.0-community-lite.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/PS5_Cheat/kylin-core/v2.0.0-community-lite/kylin-core_v2.0.0-community-lite.elf",
-      "local_path": "payloads/PS5_Cheat/kylin-core/v2.0.0-community-lite/kylin-core_v2.0.0-community-lite.elf",
-      "description": "kylin-core",
-      "version": "v2.0.0-community-lite",
-      "category": "PS5 Cheat",
-      "checksum": "7f5245f2db67b131c6f9e991b731117c2c730923a9dd65a2d82b36f2e2b91545"
-    },
-    {
       "name": "A53-Kstuff-Shadowmountplus-3In1",
       "filename": "A53-Kstuff-ShadowMountPlus-3in1.elf",
       "url": "https://erkguv.github.io/evoX-CoreOS/payloads/PS5_Beta/A53-Kstuff-ShadowMountPlus-3in1_SoNic-AIO_Experimental/Source-Fixe/A53-Kstuff-ShadowMountPlus-3in1.elf",
@@ -190,22 +180,22 @@
       "checksum": "e8230ac4597b8f0388e75d7515ad1a2e251c4589cc3b8d56a483ffae73627eed"
     },
     {
-      "name": "Web-File-Mgr-V1.15",
-      "filename": "web-file-mgr-v1.15.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.15/web-file-mgr-v1.15.elf",
-      "local_path": "payloads/ps5_file_explorer/ps5-web-file-manager/v1.15/web-file-mgr-v1.15.elf",
+      "name": "Web-File-Mgr-V1.15B",
+      "filename": "web-file-mgr-v1.15b.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.15b/web-file-mgr-v1.15b.elf",
+      "local_path": "payloads/ps5_file_explorer/ps5-web-file-manager/v1.15b/web-file-mgr-v1.15b.elf",
       "description": "PS5 Web File Manager http://your-ps5-ip:8888.",
-      "version": "v1.15",
+      "version": "v1.15b",
       "category": "PS5 File Explorer",
-      "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff"
+      "checksum": "3acdc0dd415ba6929fdca84d8c6698d92c72111847aae3f27c5a698d0235d8b5"
     },
     {
       "name": "Wfm-7Zip-Helper",
       "filename": "wfm-7zip-helper.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.15/wfm-7zip-helper.elf",
-      "local_path": "payloads/ps5_file_explorer/ps5-web-file-manager/v1.15/wfm-7zip-helper.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.15b/wfm-7zip-helper.elf",
+      "local_path": "payloads/ps5_file_explorer/ps5-web-file-manager/v1.15b/wfm-7zip-helper.elf",
       "description": "PS5 Web File Manager http://your-ps5-ip:8888.",
-      "version": "v1.15",
+      "version": "v1.15b",
       "category": "PS5 File Explorer",
       "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d"
     },
@@ -489,13 +479,14 @@
       "checksum": "14d5147546ec26d54973fbad975d380539832834d8940e3806f902e2183b2779"
     },
     {
-      "name": "Genplusgxps5 V2.2",
-      "filename": "genplusgxPS5_v2.2.elf",
-      "url": "",
-      "local_path": "payloads/ps5_emulator/genplusgxPS5/v2.2/genplusgxPS5_v2.2.elf",
-      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
-      "version": "genplusgxPS5",
-      "checksum": "0acf4a5edd0443a1540ee509cb1fb16bd4ba6d7533a53bd0992e6eaa76508494"
+      "name": "Genplusgxps5 V2.4.0",
+      "filename": "genplusgxPS5_v2.4.0.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.4.0/genplusgxPS5_v2.4.0.elf",
+      "local_path": "payloads/ps5_emulator/genplusgxPS5/v2.4.0/genplusgxPS5_v2.4.0.elf",
+      "description": "Port of Genesis-Plus-GX for PS55",
+      "version": "v2.4.0",
+      "category": "PS5 Emulator",
+      "checksum": "8185b699af0d5b09c73004f925f9372e8ab71d21b5c8e4b0dfe987018ff9c96d"
     },
     {
       "name": "Ps5X360 V1.0.2",
@@ -854,7 +845,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "d5a4866cc033d57f350d71229cea750dd3f09c044d37a47f3a3ffdec6bba6712"
+      "checksum": "124276ecb71ea070323821a75b2ecdb5a87bba91e574afdc6cd195b2d9716614"
     },
     {
       "name": "Ps5Debug-Ng V1.3.3",
@@ -1047,14 +1038,14 @@
       "checksum": "8535d399612d61c50a528b2ae416f2fc3ccfb7480296df99c17302583fb3e345"
     },
     {
-      "name": "Onionhen V1.0.0-Beta2",
-      "filename": "onionHEN_v1.0.0-beta2.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta2/onionHEN_v1.0.0-beta2.elf",
-      "local_path": "payloads/ps5_hen_loader/onionHEN/v1.0.0-beta2/onionHEN_v1.0.0-beta2.elf",
+      "name": "Onionhen V1.0.0-Beta3",
+      "filename": "onionHEN_v1.0.0-beta3.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta3/onionHEN_v1.0.0-beta3.elf",
+      "local_path": "payloads/ps5_hen_loader/onionHEN/v1.0.0-beta3/onionHEN_v1.0.0-beta3.elf",
       "description": "An all-in-one HEN and Toolbox for PlayStation 5.",
-      "version": "v1.0.0-beta2",
+      "version": "v1.0.0-beta3",
       "category": "PS5 HEN Loader",
-      "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922"
+      "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8"
     },
     {
       "name": "Etahen-2.6B",
@@ -1150,6 +1141,15 @@
       "checksum": "989f26d292d07a35581a2ee36766fc477fc2f5deedb2a9d0cedae5ee19667eba"
     },
     {
+      "name": "Web-File-Mgr-V1.15",
+      "filename": "web-file-mgr-v1.15.elf",
+      "url": "",
+      "local_path": "payloads/ps5_file_explorer/ps5-web-file-manager/v1.15/web-file-mgr-v1.15.elf",
+      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+      "version": "ps5-web-file-manager",
+      "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff"
+    },
+    {
       "name": "Web-File-Mgr-V1.13-Rc2",
       "filename": "web-file-mgr-v1.13-rc2.elf",
       "url": "",
@@ -1184,6 +1184,15 @@
       "description": "Récupéré depuis le stockage local (Interne / Fallback)",
       "version": "garlic-savemgr",
       "checksum": "88ed2c04be0f20342a6e83eef7a97c8f3de9f15359f5859e00083e534888a062"
+    },
+    {
+      "name": "Kylin-Core V2.0.0-Community-Lite",
+      "filename": "kylin-core_v2.0.0-community-lite.elf",
+      "url": "",
+      "local_path": "payloads/PS5_Cheat/kylin-core/v2.0.0-community-lite/kylin-core_v2.0.0-community-lite.elf",
+      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+      "version": "kylin-core",
+      "checksum": "7f5245f2db67b131c6f9e991b731117c2c730923a9dd65a2d82b36f2e2b91545"
     },
     {
       "name": "Zftpd-Ps5-V1.7.0",
