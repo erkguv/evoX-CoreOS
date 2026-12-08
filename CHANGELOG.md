@@ -1,5 +1,10 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 08/12/2026 à 01:32
+* **PAYLOADS**
+  * `Webkit-Autoloader-Installer V0.9.0` (v0.9.0) - *Nouveau*
+  * `Ps5 Unified Autoloader V0.1.8-Eb06156` (v0.1.8-eb06156) - *Nouveau*
+
 ## Build du 07/12/2026 à 06:43
 * **PAYLOADS**
   * `Web-File-Mgr-V1.15B` (v1.15b) - *Nouveau*
