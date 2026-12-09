@@ -1,5 +1,12 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 09/12/2026 à 20:11
+* **PAYLOADS**
+  * `Web-File-Mgr-V1.16` (v1.16) - *Nouveau*
+  * `Wfm-7Zip-Helper` (v1.16) - *Mise à jour (Précédent: v1.15b)*
+  * `Onionhen V1.0.0-Beta4` (v1.0.0-beta4) - *Nouveau*
+  * `Web-File-Mgr-V1.15B` (ps5-web-file-manager) - *Mise à jour (Précédent: v1.15b)*
+
 ## Build du 08/12/2026 à 01:32
 * **PAYLOADS**
   * `Webkit-Autoloader-Installer V0.9.0` (v0.9.0) - *Nouveau*
