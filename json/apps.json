@@ -2,6 +2,26 @@
   "name": "AIO Store Apps",
   "apps": [
     {
+      "name": "Ppsa99004",
+      "filename": "PPSA99004.zip",
+      "url": "https://github.com/quatrixone/ProsperoAI/releases/download/01.007.000/PPSA99004.zip",
+      "local_path": "apps/ProsperoAI/01.007.000/PPSA99004.zip",
+      "description": "Private, local generative AI for PlayStation 5 homebrew",
+      "version": "01.007.000",
+      "checksum": "68759ee86af6a018c3a1b4203aa97b80ee12fcd9472f673ef177d3fb1dacc7aa",
+      "category": "Applications"
+    },
+    {
+      "name": "Spectrumlibrary 1.0.4",
+      "filename": "SpectrumLibrary_1.0.4.zip",
+      "url": "https://github.com/Phoenixx1202/Spectrum-Library-PC/releases/download/1.0.4/SpectrumLibrary_1.0.4.zip",
+      "local_path": "apps/Spectrum-Library-PC/1.0.4/SpectrumLibrary_1.0.4.zip",
+      "description": "Spectrum-Library-PC",
+      "version": "1.0.4",
+      "checksum": "ac2bf12d56a3892ecaef4e00e8c002cfeffa7cae53aea985e3be6152dbde40c0",
+      "category": "Applications"
+    },
+    {
       "name": "Flycast-Ps5-2026.10.06",
       "filename": "flycast-ps5-2026.10.06.zip",
       "url": "https://github.com/rpf16rj/flycast-ps5-libretro-core/releases/download/v2026.10.06-run14/flycast-ps5-2026.10.06.zip",
@@ -252,36 +272,6 @@
       "category": "Applications"
     },
     {
-      "name": "Emulatorpack",
-      "filename": "EmulatorPack.zip",
-      "url": "https://github.com/SvenGDK/Prospero-Multi-Tools/releases/download/v1/EmulatorPack.zip",
-      "local_path": "apps/Prospero_Multi_Tools/v1/EmulatorPack.zip",
-      "description": "Backup manager for PS5",
-      "version": "v1",
-      "checksum": "1107bc5a546a332b921f532c8cdde977c3598714b075286d3911cd0c717b6b02",
-      "category": "Applications"
-    },
-    {
-      "name": "Prosperomultitools",
-      "filename": "ProsperoMultiTools.zip",
-      "url": "https://github.com/SvenGDK/Prospero-Multi-Tools/releases/download/v1/ProsperoMultiTools.zip",
-      "local_path": "apps/Prospero_Multi_Tools/v1/ProsperoMultiTools.zip",
-      "description": "Backup manager for PS5",
-      "version": "v1",
-      "checksum": "0e7c60d0e860cd0cafb939f668ccae57f53503f2c2371b4193a81ab306346d6b",
-      "category": "Applications"
-    },
-    {
-      "name": "Prosperoexplorer-V1",
-      "filename": "ProsperoExplorer-v1.zip",
-      "url": "https://github.com/SvenGDK/Prospero-Explorer/releases/download/v1.0/ProsperoExplorer-v1.zip",
-      "local_path": "apps/Prospero_Explorer/v1.0/ProsperoExplorer-v1.zip",
-      "description": "File explorer for PS5 that manages files and archives, plays media, edits text, installs packages and serves files over the network",
-      "version": "v1.0",
-      "checksum": "3eaee706e8aca772fce734b494e56729ddedec218597ab9baf940094a0cdfc7e",
-      "category": "Applications"
-    },
-    {
       "name": "Ppsa99000",
       "filename": "PPSA99000.zip",
       "url": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.122/PPSA99000.zip",
@@ -289,26 +279,6 @@
       "description": "homebrew store",
       "version": "v1.000.122",
       "checksum": "104a09a9b2c9a4d23ff3689071150debbcf5550156dd635134473fb56b52d0c0",
-      "category": "Applications"
-    },
-    {
-      "name": "Spectrumlibrary 1.0.4",
-      "filename": "SpectrumLibrary_1.0.4.zip",
-      "url": "https://github.com/Phoenixx1202/Spectrum-Library-PC/releases/download/1.0.4/SpectrumLibrary_1.0.4.zip",
-      "local_path": "apps/Spectrum-Library-PC/1.0.4/SpectrumLibrary_1.0.4.zip",
-      "description": "Spectrum-Library-PC",
-      "version": "1.0.4",
-      "checksum": "ac2bf12d56a3892ecaef4e00e8c002cfeffa7cae53aea985e3be6152dbde40c0",
-      "category": "Applications"
-    },
-    {
-      "name": "Ppsa99004",
-      "filename": "PPSA99004.zip",
-      "url": "https://github.com/quatrixone/ProsperoAI/releases/download/01.007.000/PPSA99004.zip",
-      "local_path": "apps/ProsperoAI/01.007.000/PPSA99004.zip",
-      "description": "Private, local generative AI for PlayStation 5 homebrew",
-      "version": "01.007.000",
-      "checksum": "68759ee86af6a018c3a1b4203aa97b80ee12fcd9472f673ef177d3fb1dacc7aa",
       "category": "Applications"
     }
   ]
