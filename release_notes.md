@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.14-0340)
+### 🚀 Synthèse de la mise à jour (v2026.12.15-0054)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -124,7 +124,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PS5_Unified_Autoloader_v0.1.8-eb06156.elf`
   * `pldmgr_v0.6.6.elf`
   * `PIZZA-HEN_v2.00.elf`
-  * `onionHEN_v1.0.0-beta7.elf`
+  * `onionHEN_v1.0.0-beta8.elf`
   * `etaHEN-2.6B.bin`
   * `ProsperoMgr.elf`
   * `savemnt-offset-dumper_v1.0.0.elf`
@@ -198,7 +198,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
 
 * **apps**
   * `PPSA99004.zip`
-  * `SpectrumLibrary_1.0.4.zip`
   * `flycast-ps5-2026.10.06.zip`
   * `PPSA50011.zip`
   * `PS5X360-Helper.elf`

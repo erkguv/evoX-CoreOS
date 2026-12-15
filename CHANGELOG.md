@@ -1,5 +1,9 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 15/12/2026 à 00:54
+* **PAYLOADS**
+  * `Onionhen V1.0.0-Beta8` (v1.0.0-beta8) - *Nouveau*
+
 ## Build du 14/12/2026 à 03:40
 * **PAYLOADS**
   * `Onionhen V1.0.0-Beta7` (v1.0.0-beta7) - *Nouveau*

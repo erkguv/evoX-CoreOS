@@ -629,10 +629,10 @@
       <pubDate>v2.00</pubDate>
     </item>
     <item>
-      <title>[Payloads] Onionhen V1.0.0-Beta7</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta7/onionHEN_v1.0.0-beta7.elf</link>
+      <title>[Payloads] Onionhen V1.0.0-Beta8</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta8/onionHEN_v1.0.0-beta8.elf</link>
       <description>An all-in-one HEN and Toolbox for PlayStation 5.</description>
-      <pubDate>v1.0.0-beta7</pubDate>
+      <pubDate>v1.0.0-beta8</pubDate>
     </item>
     <item>
       <title>[Payloads] Etahen-2.6B</title>
@@ -945,12 +945,6 @@
       <link>https://github.com/quatrixone/ProsperoAI/releases/download/01.007.000/PPSA99004.zip</link>
       <description>Private, local generative AI for PlayStation 5 homebrew</description>
       <pubDate>01.007.000</pubDate>
-    </item>
-    <item>
-      <title>[Applications] Spectrumlibrary 1.0.4</title>
-      <link>https://github.com/Phoenixx1202/Spectrum-Library-PC/releases/download/1.0.4/SpectrumLibrary_1.0.4.zip</link>
-      <description>Spectrum-Library-PC</description>
-      <pubDate>1.0.4</pubDate>
     </item>
     <item>
       <title>[Applications] Flycast-Ps5-2026.10.06</title>
