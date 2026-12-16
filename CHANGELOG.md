@@ -1,5 +1,9 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 16/12/2026 à 02:05
+* **PAYLOADS**
+  * `Ps5-Ezremote-Client V2.23` (2.23) - *Nouveau*
+
 ## Build du 15/12/2026 à 00:54
 * **PAYLOADS**
   * `Onionhen V1.0.0-Beta8` (v1.0.0-beta8) - *Nouveau*
