@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.16-1654)
+### 🚀 Synthèse de la mise à jour (v2026.12.16-2357)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -38,7 +38,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ps5-overlay-kus_v1.0.19.elf`
   * `BFpilot_v0.5.0.elf`
   * `lapy_jb_daemon.elf`
-  * `web-file-mgr-v1.16.elf`
+  * `web-file-mgr-v1.17.elf`
   * `wfm-7zip-helper.elf`
   * `PS5-File-Explorer_vfile-explorer-v0.2.1.elf`
   * `ps5-fan-control_v0.3.elf`
@@ -82,7 +82,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `zftpd-ps5-zhttp-v1.7.1.elf`
   * `zftpd-ps5-v1.7.1.elf`
   * `elfldr_v0.28.elf`
-  * `ftpsrv_ps5-payload_v0.22.elf`
+  * `ftpsrv_ps5-payload_v0.23.elf`
   * `websrv_v0.34.elf`
   * `gdbsrv_v0.9.elf`
   * `klogsrv_v0.9.elf`
@@ -129,6 +129,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ProsperoMgr.elf`
   * `savemnt-offset-dumper_v1.0.0.elf`
   * `web-file-mgr-v1.14.elf`
+  * `web-file-mgr-v1.16.elf`
   * `web-file-mgr_v1.9.elf`
   * `web-file-mgr-v1.9.elf`
   * `web-file-mgr-v1.12.elf`

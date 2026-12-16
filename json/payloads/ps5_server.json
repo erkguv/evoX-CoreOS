@@ -32,14 +32,14 @@
       "checksum": "66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458"
     },
     {
-      "name": "Ftpsrv Ps5-Payload V0.22",
-      "filename": "ftpsrv_ps5-payload_v0.22.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_ps5-payload/v0.22/ftpsrv_ps5-payload_v0.22.elf",
-      "local_path": "payloads/ps5_server/ftpsrv_ps5-payload/v0.22/ftpsrv_ps5-payload_v0.22.elf",
+      "name": "Ftpsrv Ps5-Payload V0.23",
+      "filename": "ftpsrv_ps5-payload_v0.23.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_ps5-payload/v0.23/ftpsrv_ps5-payload_v0.23.elf",
+      "local_path": "payloads/ps5_server/ftpsrv_ps5-payload/v0.23/ftpsrv_ps5-payload_v0.23.elf",
       "description": "FTP server background daemon. Port: 21",
-      "version": "v0.22",
+      "version": "v0.23",
       "category": "PS5 Server",
-      "checksum": "5e845b93dac8906f15f72dbe5b3ee07d3a4c47474a3afd4126d8ba4a280b106d"
+      "checksum": "50f413e2b5f35958fefec315a210fa39ee6f64bcc3f82f2c7568fd82fc889888"
     },
     {
       "name": "Websrv V0.34",
