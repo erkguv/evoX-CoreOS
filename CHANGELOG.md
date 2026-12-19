@@ -1,5 +1,10 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 19/12/2026 à 11:41
+* **FFPFSC**
+  * `Evoplayer-V0.14.5-Ppsa99039-Pro` (v0.14.5) - *Nouveau*
+  * `Evoplayer-V0.14.5-Ppsa99039` (v0.14.5) - *Nouveau*
+
 ## Build du 17/12/2026 à 12:38
 * **PAYLOADS**
   * `Onionhen V1.0.0-Beta9` (v1.0.0-beta9) - *Nouveau*
