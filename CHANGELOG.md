@@ -1,5 +1,12 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 20/12/2026 à 03:58
+* **PAYLOADS**
+  * `Poords4-Stop V0.3.0` (v0.3.0) - *Nouveau*
+  * `Poords4-Status V0.3.0` (v0.3.0) - *Nouveau*
+  * `Poords4 V0.3.0` (v0.3.0) - *Nouveau*
+  * `Bfpilot V0.5.0` (v0.5.0) - *Mise à jour (Précédent: BFpilot)*
+
 ## Build du 19/12/2026 à 11:41
 * **FFPFSC**
   * `Evoplayer-V0.14.5-Ppsa99039-Pro` (v0.14.5) - *Nouveau*
