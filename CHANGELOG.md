@@ -1,5 +1,9 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 20/12/2026 à 21:18
+* **APPS**
+  * `Ppsa99000` (v1.000.123) - *Mise à jour (Précédent: v1.000.122)*
+
 ## Build du 20/12/2026 à 03:58
 * **PAYLOADS**
   * `Poords4-Stop V0.3.0` (v0.3.0) - *Nouveau*
