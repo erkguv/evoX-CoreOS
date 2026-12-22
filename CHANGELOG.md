@@ -1,5 +1,12 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 22/12/2026 à 22:57
+* **PAYLOADS**
+  * `Web-File-Mgr-V1.18` (v1.18) - *Nouveau*
+  * `Wfm-7Zip-Helper` (v1.18) - *Mise à jour (Précédent: v1.17)*
+  * `Web-File-Mgr-V1.17` (ps5-web-file-manager) - *Mise à jour (Précédent: v1.17)*
+  * `Shadowmountplus` (ShadowMountPlus) - *Mise à jour (Précédent: 1.7beta12)*
+
 ## Build du 22/12/2026 à 00:16
 * **PAYLOADS**
   * `Ps5-Ezremote-Client V2.24` (2.24) - *Nouveau*

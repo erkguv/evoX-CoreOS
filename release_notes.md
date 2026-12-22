@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.22-1343)
+### 🚀 Synthèse de la mise à jour (v2026.12.22-2257)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -29,7 +29,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `overlay_payload.elf`
   * `PS5-Game-Compressor_v1.0.4.elf`
   * `ps5-app-dumper_v2.10.elf`
-  * `shadowmountplus.elf`
   * `BackPork_v0.1.elf`
   * `apr_emu_updater_v2.0.6.elf`
   * `PS5-Game-Compressor_fork_v1.1.1.elf`
@@ -110,7 +109,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `kstuff-a53_SoNic_vkstuffbackport.elf`
   * `BFpilot_v0.5.1.elf`
   * `lapy_jb_daemon.elf`
-  * `web-file-mgr-v1.17.elf`
+  * `web-file-mgr-v1.18.elf`
   * `wfm-7zip-helper.elf`
   * `PS5-File-Explorer_vfile-explorer-v0.2.1.elf`
   * `etaHEN_v2.5B.bin`
@@ -139,6 +138,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `web-file-mgr-v1.16.elf`
   * `web-file-mgr-v1.11b.elf`
   * `web-file-mgr-v1.13-rc2.elf`
+  * `web-file-mgr-v1.17.elf`
   * `web-file-mgr-v1.12.elf`
   * `web-file-mgr-v1.15b.elf`
   * `web-file-mgr-v1.13-rc1.elf`
@@ -153,6 +153,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `garlic-savemgr_v1.15-beta9.elf`
   * `ps5_overlay_shellui.elf`
   * `ps5_overlay.elf`
+  * `shadowmountplus.elf`
   * `kylin-core_v2.0.0-community-lite.elf`
   * `pegasus-dl_v1.11.0.elf`
   * `ps5library-agent-0.2.70.elf`
