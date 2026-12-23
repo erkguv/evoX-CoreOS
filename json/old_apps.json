@@ -2,6 +2,46 @@
     "name": "AIO Store Apps",
     "apps": [
         {
+            "name": "Castation-0.4.0",
+            "filename": "castation-0.4.0.zip",
+            "url": "https://github.com/BrinooTk/castation/releases/download/v0.4.0/castation-0.4.0.zip",
+            "local_path": "apps/castation/v0.4.0/castation-0.4.0.zip",
+            "description": "Dreamcast emulator based on Flycast PlayStation 5 homebrew",
+            "version": "v0.4.0",
+            "checksum": "6b17a8feaf3a51c82c5bf572ebd54346457057d78bb25e274e97692f04bfdf6d",
+            "category": "Applications"
+        },
+        {
+            "name": "Dump Installer",
+            "filename": "dump_installer.zip",
+            "url": "https://github.com/EchoStretch/dump_installer/releases/download/1.07/dump_installer.zip",
+            "local_path": "apps/dump_installer/1.07/dump_installer.zip",
+            "description": "Dump installer howmebrew",
+            "version": "1.07",
+            "checksum": "5096f5775236758803d2a4fc3c257973d27e0fb1429ecd5f75b0c74382c1403c",
+            "category": "Applications"
+        },
+        {
+            "name": "Dump Runner",
+            "filename": "dump_runner.zip",
+            "url": "https://github.com/EchoStretch/dump_runner/releases/download/v1.02/dump_runner.zip",
+            "local_path": "apps/dump_runner/v1.02/dump_runner.zip",
+            "description": "Dump runner howmebrew",
+            "version": "v1.02",
+            "checksum": "0ffc4af70b23f7a3c6e943732fab76a7b353f03048958df7699b40e2ec539b1d",
+            "category": "Applications"
+        },
+        {
+            "name": "Ppsa99000",
+            "filename": "PPSA99000.zip",
+            "url": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.123/PPSA99000.zip",
+            "local_path": "apps/ProsperoStore/v1.000.123/PPSA99000.zip",
+            "description": "homebrew store",
+            "version": "v1.000.123",
+            "checksum": "a7e5818ef1ef85cc540d8550c8091bb1a89038cccaa24c85b02ba739f9f1500c",
+            "category": "Applications"
+        },
+        {
             "name": "Flycast-Ps5-2026.10.06",
             "filename": "flycast-ps5-2026.10.06.zip",
             "url": "https://github.com/rpf16rj/flycast-ps5-libretro-core/releases/download/v2026.10.06-run14/flycast-ps5-2026.10.06.zip",
@@ -62,33 +102,23 @@
             "category": "Applications"
         },
         {
-            "name": "Castation-0.4.0",
-            "filename": "castation-0.4.0.zip",
-            "url": "https://github.com/BrinooTk/castation/releases/download/v0.4.0/castation-0.4.0.zip",
-            "local_path": "apps/castation/v0.4.0/castation-0.4.0.zip",
-            "description": "Dreamcast flycast emu for ps5",
-            "version": "v0.4.0",
-            "checksum": "6b17a8feaf3a51c82c5bf572ebd54346457057d78bb25e274e97692f04bfdf6d",
+            "name": "Porpoise-5.1",
+            "filename": "Porpoise-5.1.zip",
+            "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.1/Porpoise-5.1.zip",
+            "local_path": "apps/Porpoise/v5.1/Porpoise-5.1.zip",
+            "description": "GameCube and Wii Dolphin emu for ps5",
+            "version": "v5.1",
+            "checksum": "ecf63bc341286e43438ff0e2bd18fa12548da15b1c6959f0cd4dd734d8c0895f",
             "category": "Applications"
         },
         {
-            "name": "Porpoise-5.0",
-            "filename": "Porpoise-5.0.zip",
-            "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.0/Porpoise-5.0.zip",
-            "local_path": "apps/Porpoise/v5.0/Porpoise-5.0.zip",
+            "name": "Source-Code-Porpoise-5.1",
+            "filename": "Source-Code-Porpoise-5.1.zip",
+            "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.1/Source-Code-Porpoise-5.1.zip",
+            "local_path": "apps/Porpoise/v5.1/Source-Code-Porpoise-5.1.zip",
             "description": "GameCube and Wii Dolphin emu for ps5",
-            "version": "v5.0",
-            "checksum": "e373d6f7e83d4a892141928b9f1c25ab7918cd320db262c9fdcd1767345d5b3a",
-            "category": "Applications"
-        },
-        {
-            "name": "Source-Code-Porpoise-5.0",
-            "filename": "Source-Code-Porpoise-5.0.zip",
-            "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.0/Source-Code-Porpoise-5.0.zip",
-            "local_path": "apps/Porpoise/v5.0/Source-Code-Porpoise-5.0.zip",
-            "description": "GameCube and Wii Dolphin emu for ps5",
-            "version": "v5.0",
-            "checksum": "00f4a48c35cfb3a23c933e99ab7f7137524880d90a122179f8729e624168924d",
+            "version": "v5.1",
+            "checksum": "e2fa054f41aaa2967fa025c2552a22ce36ef5a4c7a1046d44577ea18cbe34380",
             "category": "Applications"
         },
         {
@@ -229,36 +259,6 @@
             "description": "EmuPack-NeoGeo.PS5",
             "version": "Source-Fixe",
             "checksum": "dff3c2733ff02e4c1c30d024d904ada0e9dcdc724e76842c34284a7c3174871b",
-            "category": "Applications"
-        },
-        {
-            "name": "Dump Installer",
-            "filename": "dump_installer.zip",
-            "url": "https://github.com/EchoStretch/dump_installer/releases/download/1.07/dump_installer.zip",
-            "local_path": "apps/dump_installer/1.07/dump_installer.zip",
-            "description": "Dump installer howmebrew",
-            "version": "1.07",
-            "checksum": "5096f5775236758803d2a4fc3c257973d27e0fb1429ecd5f75b0c74382c1403c",
-            "category": "Applications"
-        },
-        {
-            "name": "Dump Runner",
-            "filename": "dump_runner.zip",
-            "url": "https://github.com/EchoStretch/dump_runner/releases/download/v1.02/dump_runner.zip",
-            "local_path": "apps/dump_runner/v1.02/dump_runner.zip",
-            "description": "Dump runner howmebrew",
-            "version": "v1.02",
-            "checksum": "0ffc4af70b23f7a3c6e943732fab76a7b353f03048958df7699b40e2ec539b1d",
-            "category": "Applications"
-        },
-        {
-            "name": "Ppsa99000",
-            "filename": "PPSA99000.zip",
-            "url": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.123/PPSA99000.zip",
-            "local_path": "apps/ProsperoStore/v1.000.123/PPSA99000.zip",
-            "description": "homebrew store",
-            "version": "v1.000.123",
-            "checksum": "a7e5818ef1ef85cc540d8550c8091bb1a89038cccaa24c85b02ba739f9f1500c",
             "category": "Applications"
         },
         {
