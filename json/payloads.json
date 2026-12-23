@@ -91,6 +91,16 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b"
     },
     {
+      "name": "Shadowmountplus",
+      "filename": "shadowmountplus.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_game_dump/ShadowMountPlus/1.17beta13b/shadowmountplus.elf",
+      "local_path": "payloads/ps5_game_dump/ShadowMountPlus/1.17beta13b/shadowmountplus.elf",
+      "description": "ShadowMountPlus payload for game mounting.",
+      "version": "1.17beta13b",
+      "category": "PS5 Game Dump",
+      "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e"
+    },
+    {
       "name": "Backpork V0.1",
       "filename": "BackPork_v0.1.elf",
       "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_game_dump/BackPork/0.1/BackPork_v0.1.elf",
@@ -687,7 +697,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "7a8cad86232575ed6fe7e3b31fb8e8c04b4ecf18c4d6bd39534080de1fbae071"
+      "checksum": "7390372c6e0f26208c9975f922ed82f570c8fd4c5dc746f85c4dce22b554e53f"
     },
     {
       "name": "Snes9Xps5 V2.9",
@@ -1300,15 +1310,6 @@
       "description": "Récupéré depuis le stockage local (Interne / Fallback)",
       "version": "ps5-new-overlay",
       "checksum": "5e843b4b20b5954802a88722e5f9436d71d29bc3c82c22d7aa828b83b9960ff9"
-    },
-    {
-      "name": "Shadowmountplus",
-      "filename": "shadowmountplus.elf",
-      "url": "",
-      "local_path": "payloads/ps5_game_dump/ShadowMountPlus/1.7beta9/shadowmountplus.elf",
-      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
-      "version": "ShadowMountPlus",
-      "checksum": "928a5a7e33d2801c1c14a5ed8ad83fcab07957ba3a5daccd382dba67d408b3e2"
     },
     {
       "name": "Kylin-Core V2.0.0-Community-Lite",
