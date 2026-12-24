@@ -1,5 +1,14 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 24/12/2026 à 22:38
+* **PAYLOADS**
+  * `Zftpd-Ps5-V1.7.2` (1.7.2) - *Nouveau*
+  * `Zftpd-Ps5-Zhttp-V1.7.2` (1.7.2) - *Nouveau*
+  * `Ftpsrv Drakmor V1.16.1-Ng` (1.16.1-ng) - *Nouveau*
+  * `Nanodns V0.4A` (0.4a) - *Nouveau*
+  * `Zftpd-Ps5-V1.7.1` (zftpd) - *Mise à jour (Précédent: v1.7.1)*
+  * `Zftpd-Ps5-Zhttp-V1.7.1` (zftpd) - *Mise à jour (Précédent: v1.7.1)*
+
 ## Build du 24/12/2026 à 05:19
 * **PAYLOADS**
   * `Ps5-Ezremote-Client V2.25` (2.25) - *Nouveau*

@@ -215,16 +215,16 @@
       <pubDate>v1.2.0</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-V1.7.1</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.1/zftpd-ps5-v1.7.1.elf</link>
+      <title>[Payloads] Zftpd-Ps5-V1.7.2</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-v1.7.2.elf</link>
       <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>v1.7.1</pubDate>
+      <pubDate>1.7.2</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.7.1</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.1/zftpd-ps5-zhttp-v1.7.1.elf</link>
+      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.7.2</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf</link>
       <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>v1.7.1</pubDate>
+      <pubDate>1.7.2</pubDate>
     </item>
     <item>
       <title>[Payloads] Elfldr V0.28</title>
@@ -257,10 +257,10 @@
       <pubDate>v0.9</pubDate>
     </item>
     <item>
-      <title>[Payloads] Ftpsrv Drakmor V1.16-Ng-Stable</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_drakmor/1.16-ng-stable/ftpsrv_drakmor_v1.16-ng-stable.elf</link>
+      <title>[Payloads] Ftpsrv Drakmor V1.16.1-Ng</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_drakmor/1.16.1-ng/ftpsrv_drakmor_v1.16.1-ng.elf</link>
       <description>Drakmor</description>
-      <pubDate>1.16-ng-stable</pubDate>
+      <pubDate>1.16.1-ng</pubDate>
     </item>
     <item>
       <title>[Payloads] Ps5-Ezremote-Client V2.25</title>
@@ -287,10 +287,10 @@
       <pubDate>0.19</pubDate>
     </item>
     <item>
-      <title>[Payloads] Nanodns V0.4</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_dns/nanoDNS/0.4/nanoDNS_v0.4.elf</link>
+      <title>[Payloads] Nanodns V0.4A</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_dns/nanoDNS/0.4a/nanoDNS_v0.4a.elf</link>
       <description>Un serveur DNS ultra-léger et rapide idéal pour rediriger les requêtes de la console vers votre hôte local d</description>
-      <pubDate>0.4</pubDate>
+      <pubDate>0.4a</pubDate>
     </item>
     <item>
       <title>[Payloads] Chukei Dns V0.9.0</title>
@@ -651,6 +651,18 @@
       <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_linux/ps5-linux-loader/v2.5/ps5-linux-loader_v2.5.elf</link>
       <description>Linux loader payload for the PS5.</description>
       <pubDate>v2.5</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-V1.7.1</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.7.1</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
     </item>
     <item>
       <title>[Payloads] Zftpd-Ps5-V1.7.0</title>

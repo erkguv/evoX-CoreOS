@@ -351,24 +351,24 @@
             "checksum": "3ccc45938dcc1bb6ee766195106c928049fd632993828bcf73b5368fdebfc496"
         },
         {
-            "name": "Zftpd-Ps5-V1.7.1",
-            "filename": "zftpd-ps5-v1.7.1.elf",
-            "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.1/zftpd-ps5-v1.7.1.elf",
-            "local_path": "payloads/ps5_server/zftpd/v1.7.1/zftpd-ps5-v1.7.1.elf",
+            "name": "Zftpd-Ps5-V1.7.2",
+            "filename": "zftpd-ps5-v1.7.2.elf",
+            "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-v1.7.2.elf",
+            "local_path": "payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-v1.7.2.elf",
             "description": "FTP server payload for PS5. Port: 21",
-            "version": "v1.7.1",
+            "version": "1.7.2",
             "category": "PS5 Server",
-            "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1"
+            "checksum": "5a7d51e6a0d4b825321db577787762c4f8835e84d4ee5c2931566356f77de39b"
         },
         {
-            "name": "Zftpd-Ps5-Zhttp-V1.7.1",
-            "filename": "zftpd-ps5-zhttp-v1.7.1.elf",
-            "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.1/zftpd-ps5-zhttp-v1.7.1.elf",
-            "local_path": "payloads/ps5_server/zftpd/v1.7.1/zftpd-ps5-zhttp-v1.7.1.elf",
+            "name": "Zftpd-Ps5-Zhttp-V1.7.2",
+            "filename": "zftpd-ps5-zhttp-v1.7.2.elf",
+            "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
+            "local_path": "payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
             "description": "FTP server payload for PS5. Port: 21",
-            "version": "v1.7.1",
+            "version": "1.7.2",
             "category": "PS5 Server",
-            "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf"
+            "checksum": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb"
         },
         {
             "name": "Elfldr V0.28",
@@ -421,14 +421,14 @@
             "checksum": "e828ec144231f81547cb58bc7d2c396fa984be0c2295f31364b58017816dcceb"
         },
         {
-            "name": "Ftpsrv Drakmor V1.16-Ng-Stable",
-            "filename": "ftpsrv_drakmor_v1.16-ng-stable.elf",
-            "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_drakmor/1.16-ng-stable/ftpsrv_drakmor_v1.16-ng-stable.elf",
-            "local_path": "payloads/ps5_server/ftpsrv_drakmor/1.16-ng-stable/ftpsrv_drakmor_v1.16-ng-stable.elf",
+            "name": "Ftpsrv Drakmor V1.16.1-Ng",
+            "filename": "ftpsrv_drakmor_v1.16.1-ng.elf",
+            "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_drakmor/1.16.1-ng/ftpsrv_drakmor_v1.16.1-ng.elf",
+            "local_path": "payloads/ps5_server/ftpsrv_drakmor/1.16.1-ng/ftpsrv_drakmor_v1.16.1-ng.elf",
             "description": "Drakmor",
-            "version": "1.16-ng-stable",
+            "version": "1.16.1-ng",
             "category": "PS5 Server",
-            "checksum": "6f13d230916f5278d0a348f767531e1a7ad9a81b410bbb27160d294615bf4b14"
+            "checksum": "69f7cecb38c4b820884ecea146c779ef84a8ef9cc4334daafad6e9880c85d5b2"
         },
         {
             "name": "Ps5-Ezremote-Client V2.25",
@@ -470,14 +470,14 @@
             "checksum": "ae025ca7727b3a8abf6a705903ca9116a6fa6e7f7ead606916109cf9044c5d63"
         },
         {
-            "name": "Nanodns V0.4",
-            "filename": "nanoDNS_v0.4.elf",
-            "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_dns/nanoDNS/0.4/nanoDNS_v0.4.elf",
-            "local_path": "payloads/ps5_dns/nanoDNS/0.4/nanoDNS_v0.4.elf",
+            "name": "Nanodns V0.4A",
+            "filename": "nanoDNS_v0.4a.elf",
+            "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_dns/nanoDNS/0.4a/nanoDNS_v0.4a.elf",
+            "local_path": "payloads/ps5_dns/nanoDNS/0.4a/nanoDNS_v0.4a.elf",
             "description": "Un serveur DNS ultra-léger et rapide idéal pour rediriger les requêtes de la console vers votre hôte local d",
-            "version": "0.4",
+            "version": "0.4a",
             "category": "PS5 Dns",
-            "checksum": "fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1"
+            "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464"
         },
         {
             "name": "Chukei Dns V0.9.0",
@@ -697,7 +697,7 @@
             "description": "Connect your Bluetooth controllers to your PS5 console.",
             "version": "Source-Fixe",
             "category": "PS5 Pad Utility",
-            "checksum": "820393938933cb0a292411747ba49fb4d14ae1fe826a776cfbab0987878b1807"
+            "checksum": "4f4edc03957c1cdac43d81732992677e4d22809077f28bd7c8a1f5cf81a7a206"
         },
         {
             "name": "Snes9Xps5 V2.9",
@@ -1076,6 +1076,24 @@
             "version": "v2.5",
             "category": "PS5 Linux",
             "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49"
+        },
+        {
+            "name": "Zftpd-Ps5-V1.7.1",
+            "filename": "zftpd-ps5-v1.7.1.elf",
+            "url": "",
+            "local_path": "payloads/ps5_server/zftpd/v1.7.1/zftpd-ps5-v1.7.1.elf",
+            "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+            "version": "zftpd",
+            "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1"
+        },
+        {
+            "name": "Zftpd-Ps5-Zhttp-V1.7.1",
+            "filename": "zftpd-ps5-zhttp-v1.7.1.elf",
+            "url": "",
+            "local_path": "payloads/ps5_server/zftpd/v1.7.1/zftpd-ps5-zhttp-v1.7.1.elf",
+            "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+            "version": "zftpd",
+            "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf"
         },
         {
             "name": "Zftpd-Ps5-V1.7.0",
