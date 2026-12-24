@@ -1,5 +1,11 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 24/12/2026 à 05:19
+* **PAYLOADS**
+  * `Ps5-Ezremote-Client V2.25` (2.25) - *Nouveau*
+* **APPS**
+  * `Ppsa99000` (v1.000.124) - *Mise à jour (Précédent: v1.000.123)*
+
 ## Build du 23/12/2026 à 22:44
 * **PAYLOADS**
   * `Shadowmountplus` (1.17beta13b) - *Mise à jour (Précédent: ShadowMountPlus)*

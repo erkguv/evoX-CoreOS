@@ -431,14 +431,14 @@
             "checksum": "6f13d230916f5278d0a348f767531e1a7ad9a81b410bbb27160d294615bf4b14"
         },
         {
-            "name": "Ps5-Ezremote-Client V2.24",
-            "filename": "ps5-ezremote-client_v2.24.elf",
-            "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-client/2.24/ps5-ezremote-client_v2.24.elf",
-            "local_path": "payloads/ps5_server/ps5-ezremote-client/2.24/ps5-ezremote-client_v2.24.elf",
+            "name": "Ps5-Ezremote-Client V2.25",
+            "filename": "ps5-ezremote-client_v2.25.elf",
+            "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-client/2.25/ps5-ezremote-client_v2.25.elf",
+            "local_path": "payloads/ps5_server/ps5-ezremote-client/2.25/ps5-ezremote-client_v2.25.elf",
             "description": "Easy remote client application for PS5.",
-            "version": "2.24",
+            "version": "2.25",
             "category": "PS5 Server",
-            "checksum": "fbb4c63904bf5615de0fb143ac25dee5e37fd9381ab1a4852664b9d6a4c54cc0"
+            "checksum": "2ffcd67553caff030fe8121fce23e7c2ade6cffedea969765a9208d5028ca7a3"
         },
         {
             "name": "Ps5-Ezremote-Server V1.13",
@@ -697,7 +697,7 @@
             "description": "Connect your Bluetooth controllers to your PS5 console.",
             "version": "Source-Fixe",
             "category": "PS5 Pad Utility",
-            "checksum": "7390372c6e0f26208c9975f922ed82f570c8fd4c5dc746f85c4dce22b554e53f"
+            "checksum": "6262a30e3e6abe8fd9cdb695f85630561503ef9e20fb8587b90c5a0662aa0de0"
         },
         {
             "name": "Snes9Xps5 V2.9",

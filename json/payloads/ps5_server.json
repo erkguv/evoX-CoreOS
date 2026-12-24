@@ -82,14 +82,14 @@
       "checksum": "6f13d230916f5278d0a348f767531e1a7ad9a81b410bbb27160d294615bf4b14"
     },
     {
-      "name": "Ps5-Ezremote-Client V2.24",
-      "filename": "ps5-ezremote-client_v2.24.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-client/2.24/ps5-ezremote-client_v2.24.elf",
-      "local_path": "payloads/ps5_server/ps5-ezremote-client/2.24/ps5-ezremote-client_v2.24.elf",
+      "name": "Ps5-Ezremote-Client V2.25",
+      "filename": "ps5-ezremote-client_v2.25.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-client/2.25/ps5-ezremote-client_v2.25.elf",
+      "local_path": "payloads/ps5_server/ps5-ezremote-client/2.25/ps5-ezremote-client_v2.25.elf",
       "description": "Easy remote client application for PS5.",
-      "version": "2.24",
+      "version": "2.25",
       "category": "PS5 Server",
-      "checksum": "fbb4c63904bf5615de0fb143ac25dee5e37fd9381ab1a4852664b9d6a4c54cc0"
+      "checksum": "2ffcd67553caff030fe8121fce23e7c2ade6cffedea969765a9208d5028ca7a3"
     },
     {
       "name": "Ps5-Ezremote-Server V1.13",
