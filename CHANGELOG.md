@@ -1,5 +1,14 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 25/12/2026 à 22:41
+* **PAYLOADS**
+  * `Zftpd-Ps5-Zhttp-V1.7.3` (v1.7.3) - *Nouveau*
+  * `Zftpd-Ps5-V1.7.3` (v1.7.3) - *Nouveau*
+  * `Ps5Debug-Ng V1.3.4` (1.3.4) - *Nouveau*
+  * `Ps5-Romm V1.5.1` (v1.5.1) - *Nouveau*
+  * `Zftpd-Ps5-V1.7.2` (zftpd) - *Mise à jour (Précédent: 1.7.2)*
+  * `Zftpd-Ps5-Zhttp-V1.7.2` (zftpd) - *Mise à jour (Précédent: 1.7.2)*
+
 ## Build du 24/12/2026 à 22:38
 * **PAYLOADS**
   * `Zftpd-Ps5-V1.7.2` (1.7.2) - *Nouveau*
