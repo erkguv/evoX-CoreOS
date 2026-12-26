@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.26-0456)
+### 🚀 Synthèse de la mise à jour (v2026.12.26-1242)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -55,8 +55,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `Host-PSM-pooP2JB-v1.2.0-instala-onionhen-en_v1.2.0.elf`
   * `Host-PSM-pooP2JB-v1.2.0-instala-pldmgr_v1.2.0.elf`
   * `Host-PSM-pooP2JB-v1.2.0-instala-pldmgr-en_v1.2.0.elf`
-  * `zftpd-ps5-zhttp-v1.8.0.elf`
-  * `zftpd-ps5-v1.8.0.elf`
+  * `zftpd-ps5-zhttp-v1.8.1.elf`
+  * `zftpd-ps5-v1.8.1.elf`
   * `elfldr_v0.28.elf`
   * `ftpsrv_ps5-payload_v0.23.elf`
   * `websrv_v0.34.elf`
@@ -128,6 +128,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ps5-date-time-sync_v1.0.0.elf`
   * `FGG-Unpack_v0.1.elf`
   * `ps5-linux-loader_v2.5.elf`
+  * `zftpd-ps5-zhttp-v1.8.0.elf`
+  * `zftpd-ps5-v1.8.0.elf`
   * `zftpd-ps5-v1.7.1.elf`
   * `zftpd-ps5-zhttp-v1.7.1.elf`
   * `zftpd-ps5-v1.7.0.elf`
