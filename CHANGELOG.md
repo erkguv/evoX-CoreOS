@@ -1,5 +1,13 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 26/12/2026 à 21:36
+* **PAYLOADS**
+  * `Bfpilot V0.5.2` (v0.5.2) - *Nouveau*
+  * `Zftpd-Ps5-Zhttp-V1.9.0-Beta` (v1.9.0-beta) - *Nouveau*
+  * `Zftpd-Ps5-V1.9.0-Beta` (v1.9.0-beta) - *Nouveau*
+  * `Zftpd-Ps5-V1.8.1` (zftpd) - *Mise à jour (Précédent: v1.8.1)*
+  * `Zftpd-Ps5-Zhttp-V1.8.1` (zftpd) - *Mise à jour (Précédent: v1.8.1)*
+
 ## Build du 26/12/2026 à 12:42
 * **PAYLOADS**
   * `Zftpd-Ps5-Zhttp-V1.8.1` (v1.8.1) - *Nouveau*
