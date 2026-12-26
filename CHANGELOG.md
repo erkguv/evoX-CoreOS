@@ -1,5 +1,12 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 26/12/2026 à 04:56
+* **PAYLOADS**
+  * `Zftpd-Ps5-Zhttp-V1.8.0` (v1.8.0) - *Nouveau*
+  * `Zftpd-Ps5-V1.8.0` (v1.8.0) - *Nouveau*
+  * `Zftpd-Ps5-Zhttp-V1.7.3` (zftpd) - *Mise à jour (Précédent: v1.7.3)*
+  * `Zftpd-Ps5-V1.7.3` (zftpd) - *Mise à jour (Précédent: v1.7.3)*
+
 ## Build du 25/12/2026 à 22:41
 * **PAYLOADS**
   * `Zftpd-Ps5-Zhttp-V1.7.3` (v1.7.3) - *Nouveau*

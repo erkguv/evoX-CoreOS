@@ -39,8 +39,8 @@
     <outline text="Host-Psm-Poop2Jb-V1.2.0-Instala-Onionhen-En V1.2.0" title="Host-Psm-Poop2Jb-V1.2.0-Instala-Onionhen-En V1.2.0" type="rss" xmlUrl="https://erkguv.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/Host-PSM_pooP2JB/v1.2.0/Host-PSM-pooP2JB-v1.2.0-instala-onionhen-en_v1.2.0.elf" description="Host-PSM pooP2JB."/>
     <outline text="Host-Psm-Poop2Jb-V1.2.0-Instala-Pldmgr V1.2.0" title="Host-Psm-Poop2Jb-V1.2.0-Instala-Pldmgr V1.2.0" type="rss" xmlUrl="https://erkguv.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/Host-PSM_pooP2JB/v1.2.0/Host-PSM-pooP2JB-v1.2.0-instala-pldmgr_v1.2.0.elf" description="Host-PSM pooP2JB."/>
     <outline text="Host-Psm-Poop2Jb-V1.2.0-Instala-Pldmgr-En V1.2.0" title="Host-Psm-Poop2Jb-V1.2.0-Instala-Pldmgr-En V1.2.0" type="rss" xmlUrl="https://erkguv.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/Host-PSM_pooP2JB/v1.2.0/Host-PSM-pooP2JB-v1.2.0-instala-pldmgr-en_v1.2.0.elf" description="Host-PSM pooP2JB."/>
-    <outline text="Zftpd-Ps5-Zhttp-V1.7.3" title="Zftpd-Ps5-Zhttp-V1.7.3" type="rss" xmlUrl="https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf" description="FTP server payload for PS5. Port: 21"/>
-    <outline text="Zftpd-Ps5-V1.7.3" title="Zftpd-Ps5-V1.7.3" type="rss" xmlUrl="https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-v1.7.3.elf" description="FTP server payload for PS5. Port: 21"/>
+    <outline text="Zftpd-Ps5-Zhttp-V1.8.0" title="Zftpd-Ps5-Zhttp-V1.8.0" type="rss" xmlUrl="https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf" description="FTP server payload for PS5. Port: 21"/>
+    <outline text="Zftpd-Ps5-V1.8.0" title="Zftpd-Ps5-V1.8.0" type="rss" xmlUrl="https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.0/zftpd-ps5-v1.8.0.elf" description="FTP server payload for PS5. Port: 21"/>
     <outline text="Elfldr V0.28" title="Elfldr V0.28" type="rss" xmlUrl="https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/elfldr/v0.28/elfldr_v0.28.elf" description="ELF Loader utility. Port: 9020 / 9021"/>
     <outline text="Ftpsrv Ps5-Payload V0.23" title="Ftpsrv Ps5-Payload V0.23" type="rss" xmlUrl="https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_ps5-payload/v0.23/ftpsrv_ps5-payload_v0.23.elf" description="FTP server background daemon. Port: 21"/>
     <outline text="Websrv V0.34" title="Websrv V0.34" type="rss" xmlUrl="https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/websrv/v0.34/websrv_v0.34.elf" description="HTTP Web server payload. Port: 8080"/>
@@ -118,6 +118,8 @@
     <outline text="Zftpd-Ps5-Zhttp-V1.7.0" title="Zftpd-Ps5-Zhttp-V1.7.0" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Zftpd-Ps5-Zhttp-V1.6.0" title="Zftpd-Ps5-Zhttp-V1.6.0" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Zftpd-Ps5-V1.6.0" title="Zftpd-Ps5-V1.6.0" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
+    <outline text="Zftpd-Ps5-Zhttp-V1.7.3" title="Zftpd-Ps5-Zhttp-V1.7.3" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
+    <outline text="Zftpd-Ps5-V1.7.3" title="Zftpd-Ps5-V1.7.3" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Zftpd-Ps5-V1.7.2" title="Zftpd-Ps5-V1.7.2" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Zftpd-Ps5-Zhttp-V1.7.2" title="Zftpd-Ps5-Zhttp-V1.7.2" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Nuvio-Ps5 V1.8.0" title="Nuvio-Ps5 V1.8.0" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>

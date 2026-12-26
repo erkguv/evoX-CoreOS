@@ -215,16 +215,16 @@
       <pubDate>v1.2.0</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.7.3</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf</link>
+      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.8.0</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf</link>
       <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>v1.7.3</pubDate>
+      <pubDate>v1.8.0</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-V1.7.3</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-v1.7.3.elf</link>
+      <title>[Payloads] Zftpd-Ps5-V1.8.0</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.0/zftpd-ps5-v1.8.0.elf</link>
       <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>v1.7.3</pubDate>
+      <pubDate>v1.8.0</pubDate>
     </item>
     <item>
       <title>[Payloads] Elfldr V0.28</title>
@@ -684,6 +684,18 @@
     </item>
     <item>
       <title>[Payloads] Zftpd-Ps5-V1.6.0</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.7.3</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-V1.7.3</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>zftpd</pubDate>

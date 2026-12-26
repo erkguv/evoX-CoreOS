@@ -351,24 +351,24 @@
       "checksum": "3ccc45938dcc1bb6ee766195106c928049fd632993828bcf73b5368fdebfc496"
     },
     {
-      "name": "Zftpd-Ps5-Zhttp-V1.7.3",
-      "filename": "zftpd-ps5-zhttp-v1.7.3.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf",
-      "local_path": "payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf",
+      "name": "Zftpd-Ps5-Zhttp-V1.8.0",
+      "filename": "zftpd-ps5-zhttp-v1.8.0.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.7.3",
+      "version": "v1.8.0",
       "category": "PS5 Server",
-      "checksum": "11e12fe75e072d0d9d4b4bd81e5e07b6b7c613ffda4d4e5bae708e15113a3be4"
+      "checksum": "591838df244f3797540897f342cce932667cbfa76407d2cd35be5918320de1a3"
     },
     {
-      "name": "Zftpd-Ps5-V1.7.3",
-      "filename": "zftpd-ps5-v1.7.3.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-v1.7.3.elf",
-      "local_path": "payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-v1.7.3.elf",
+      "name": "Zftpd-Ps5-V1.8.0",
+      "filename": "zftpd-ps5-v1.8.0.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.0/zftpd-ps5-v1.8.0.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.8.0/zftpd-ps5-v1.8.0.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.7.3",
+      "version": "v1.8.0",
       "category": "PS5 Server",
-      "checksum": "f3fd65bbe433406a0d6414df1db199115756a64d64bf873515607df185e6a2ba"
+      "checksum": "797c5a62140e56abb2fd2ed8062a101d58cc3d4da4785eb8617093762eefdeac"
     },
     {
       "name": "Elfldr V0.28",
@@ -697,7 +697,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "bf436e18a87e59a8c33ac7d9fb694d9a5e9508b4d72fa0ddf8ec36c709b0a2f8"
+      "checksum": "3b63570406ba5f992b1feeacb30db14d169908178784f7720a8b7528876a0e0e"
     },
     {
       "name": "Snes9Xps5 V2.9",
@@ -1130,6 +1130,24 @@
       "description": "Récupéré depuis le stockage local (Interne / Fallback)",
       "version": "zftpd",
       "checksum": "39ed57bef579282418f822da2e58ea5d56acfa5aa4cd38816744b1f610bfa14d"
+    },
+    {
+      "name": "Zftpd-Ps5-Zhttp-V1.7.3",
+      "filename": "zftpd-ps5-zhttp-v1.7.3.elf",
+      "url": "",
+      "local_path": "payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf",
+      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+      "version": "zftpd",
+      "checksum": "11e12fe75e072d0d9d4b4bd81e5e07b6b7c613ffda4d4e5bae708e15113a3be4"
+    },
+    {
+      "name": "Zftpd-Ps5-V1.7.3",
+      "filename": "zftpd-ps5-v1.7.3.elf",
+      "url": "",
+      "local_path": "payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-v1.7.3.elf",
+      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+      "version": "zftpd",
+      "checksum": "f3fd65bbe433406a0d6414df1db199115756a64d64bf873515607df185e6a2ba"
     },
     {
       "name": "Zftpd-Ps5-V1.7.2",
