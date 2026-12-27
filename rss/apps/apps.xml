@@ -65,16 +65,22 @@
       <pubDate>v3.6</pubDate>
     </item>
     <item>
-      <title>Porpoise-5.1</title>
-      <link>https://github.com/elripalda/Porpoise/releases/download/v5.1/Porpoise-5.1.zip</link>
+      <title>Porpoise-5.5-Installer</title>
+      <link>https://github.com/elripalda/Porpoise/releases/download/v5.5/Porpoise-5.5-Installer.elf</link>
       <description>GameCube and Wii Dolphin emu for ps5</description>
-      <pubDate>v5.1</pubDate>
+      <pubDate>v5.5</pubDate>
     </item>
     <item>
-      <title>Source-Code-Porpoise-5.1</title>
-      <link>https://github.com/elripalda/Porpoise/releases/download/v5.1/Source-Code-Porpoise-5.1.zip</link>
+      <title>Porpoise-5.5</title>
+      <link>https://github.com/elripalda/Porpoise/releases/download/v5.5/Porpoise-5.5.zip</link>
       <description>GameCube and Wii Dolphin emu for ps5</description>
-      <pubDate>v5.1</pubDate>
+      <pubDate>v5.5</pubDate>
+    </item>
+    <item>
+      <title>Source-Code-Porpoise-5.5</title>
+      <link>https://github.com/elripalda/Porpoise/releases/download/v5.5/Source-Code-Porpoise-5.5.zip</link>
+      <description>GameCube and Wii Dolphin emu for ps5</description>
+      <pubDate>v5.5</pubDate>
     </item>
     <item>
       <title>Ppsa19111</title>

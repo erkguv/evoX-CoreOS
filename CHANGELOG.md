@@ -1,5 +1,13 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 27/12/2026 à 22:02
+* **PAYLOADS**
+  * `Ps5Debug-Ng V1.3.5` (1.3.5) - *Nouveau*
+* **APPS**
+  * `Porpoise-5.5-Installer` (v5.5) - *Nouveau*
+  * `Porpoise-5.5` (v5.5) - *Nouveau*
+  * `Source-Code-Porpoise-5.5` (v5.5) - *Nouveau*
+
 ## Build du 27/12/2026 à 04:46
 * **PAYLOADS**
   * `Prosperomgr` (v1.2.2) - *Mise à jour (Précédent: v1.2.1)*

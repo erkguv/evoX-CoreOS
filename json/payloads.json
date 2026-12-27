@@ -490,14 +490,14 @@
       "checksum": "d69081b4a68adcab517c699d8535b17830af41de635d891de4c516b43015610f"
     },
     {
-      "name": "Ps5Debug-Ng V1.3.4",
-      "filename": "ps5debug-NG_v1.3.4.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.4/ps5debug-NG_v1.3.4.elf",
-      "local_path": "payloads/ps5_sdk_debug/ps5debug-NG/1.3.4/ps5debug-NG_v1.3.4.elf",
+      "name": "Ps5Debug-Ng V1.3.5",
+      "filename": "ps5debug-NG_v1.3.5.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.5/ps5debug-NG_v1.3.5.elf",
+      "local_path": "payloads/ps5_sdk_debug/ps5debug-NG/1.3.5/ps5debug-NG_v1.3.5.elf",
       "description": "Next generation debugger payload for PS5.",
-      "version": "1.3.4",
+      "version": "1.3.5",
       "category": "PS5 Sdk Debug",
-      "checksum": "befc55b6209ebb3b51b820fe251a6ac6f7fb60f93ec20b3bda9c63a2b37cdc9d"
+      "checksum": "a71392faca9a02439973f82daac72180f22a1bae1054b6f3d8dae81af22bddf1"
     },
     {
       "name": "Ps5-Fw-Spoof",
@@ -697,7 +697,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "98a251dbae86b42e4d218587d9784199514ad663716f8293b54b554b56f274bc"
+      "checksum": "403ea3783402232ba53b96d7572c8a84263de995f019e9f6c3657b648cd3cc25"
     },
     {
       "name": "Snes9Xps5 V2.9",

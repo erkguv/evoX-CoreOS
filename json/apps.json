@@ -102,23 +102,33 @@
       "category": "Applications"
     },
     {
-      "name": "Porpoise-5.1",
-      "filename": "Porpoise-5.1.zip",
-      "url": "https://github.com/elripalda/Porpoise/releases/download/v5.1/Porpoise-5.1.zip",
-      "local_path": "apps/Porpoise/v5.1/Porpoise-5.1.zip",
+      "name": "Porpoise-5.5-Installer",
+      "filename": "Porpoise-5.5-Installer.elf",
+      "url": "https://github.com/elripalda/Porpoise/releases/download/v5.5/Porpoise-5.5-Installer.elf",
+      "local_path": "apps/Porpoise/v5.5/Porpoise-5.5-Installer.elf",
       "description": "GameCube and Wii Dolphin emu for ps5",
-      "version": "v5.1",
-      "checksum": "ecf63bc341286e43438ff0e2bd18fa12548da15b1c6959f0cd4dd734d8c0895f",
+      "version": "v5.5",
+      "checksum": "c549051b8eb8a253f4ad97008ae792c0ddd54cda74bad4524d5cfa9c74d783ed",
       "category": "Applications"
     },
     {
-      "name": "Source-Code-Porpoise-5.1",
-      "filename": "Source-Code-Porpoise-5.1.zip",
-      "url": "https://github.com/elripalda/Porpoise/releases/download/v5.1/Source-Code-Porpoise-5.1.zip",
-      "local_path": "apps/Porpoise/v5.1/Source-Code-Porpoise-5.1.zip",
+      "name": "Porpoise-5.5",
+      "filename": "Porpoise-5.5.zip",
+      "url": "https://github.com/elripalda/Porpoise/releases/download/v5.5/Porpoise-5.5.zip",
+      "local_path": "apps/Porpoise/v5.5/Porpoise-5.5.zip",
       "description": "GameCube and Wii Dolphin emu for ps5",
-      "version": "v5.1",
-      "checksum": "e2fa054f41aaa2967fa025c2552a22ce36ef5a4c7a1046d44577ea18cbe34380",
+      "version": "v5.5",
+      "checksum": "ba99c6efeb410862c98984754df67a21326637354476d418dff96a72d5cf9a0b",
+      "category": "Applications"
+    },
+    {
+      "name": "Source-Code-Porpoise-5.5",
+      "filename": "Source-Code-Porpoise-5.5.zip",
+      "url": "https://github.com/elripalda/Porpoise/releases/download/v5.5/Source-Code-Porpoise-5.5.zip",
+      "local_path": "apps/Porpoise/v5.5/Source-Code-Porpoise-5.5.zip",
+      "description": "GameCube and Wii Dolphin emu for ps5",
+      "version": "v5.5",
+      "checksum": "7355887defa454404ed6cae619425f9cc8d8ecad70e8e6b7837a078cbf59101e",
       "category": "Applications"
     },
     {

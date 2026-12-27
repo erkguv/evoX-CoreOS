@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.27-1250)
+### 🚀 Synthèse de la mise à jour (v2026.12.27-2202)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -69,7 +69,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `airpsx_v0.19.elf`
   * `nanoDNS_v0.4a.elf`
   * `Chukei_DNS_v0.9.0.elf`
-  * `ps5debug-NG_v1.3.4.elf`
+  * `ps5debug-NG_v1.3.5.elf`
   * `ps5-fw-spoof.elf`
   * `ps5-self-pager-game.elf`
   * `ps5-self-pager-system-common-lib.elf`
@@ -219,8 +219,9 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PS5X360-source-1.0.2-changes.zip`
   * `PPSA97358-EvoX.zip`
   * `PPSA97358.zip`
-  * `Porpoise-5.1.zip`
-  * `Source-Code-Porpoise-5.1.zip`
+  * `Porpoise-5.5-Installer.elf`
+  * `Porpoise-5.5.zip`
+  * `Source-Code-Porpoise-5.5.zip`
   * `PPSA19111.zip`
   * `PPSA99666.zip`
   * `PPSA99808.zip`
