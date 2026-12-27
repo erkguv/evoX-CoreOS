@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.26-2136)
+### 🚀 Synthèse de la mise à jour (v2026.12.27-0446)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -58,15 +58,15 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PS5-Power-Payloads-Project_v1.0.elf`
   * `ps5-date-time-sync_v1.0.0.elf`
   * `FGG-Unpack_v0.1.elf`
-  * `zftpd-ps5-zhttp-v1.9.0-beta.elf`
-  * `zftpd-ps5-v1.9.0-beta.elf`
+  * `zftpd-ps5-v1.8.1.elf`
+  * `zftpd-ps5-zhttp-v1.8.1.elf`
   * `elfldr_v0.28.elf`
   * `ftpsrv_ps5-payload_v0.23.elf`
   * `websrv_v0.34.elf`
   * `gdbsrv_v0.9.elf`
   * `klogsrv_v0.9.elf`
   * `ftpsrv_drakmor_v1.16.1-ng.elf`
-  * `ps5-ezremote-client_v2.25.elf`
+  * `ps5-ezremote-client_v2.26.elf`
   * `ps5-ezremote-server_v1.13.elf`
   * `ps5upload_v9.5.1.elf`
   * `airpsx_v0.19.elf`
@@ -162,8 +162,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `zftpd-ps5-v1.8.0.elf`
   * `zftpd-ps5-zhttp-v1.7.1.elf`
   * `zftpd-ps5-v1.7.1.elf`
-  * `zftpd-ps5-v1.8.1.elf`
-  * `zftpd-ps5-zhttp-v1.8.1.elf`
+  * `zftpd-ps5-zhttp-v1.9.0-beta.elf`
+  * `zftpd-ps5-v1.9.0-beta.elf`
   * `zftpd-ps5-v1.7.3.elf`
   * `zftpd-ps5-zhttp-v1.7.3.elf`
   * `zftpd-ps5-v1.6.0.elf`

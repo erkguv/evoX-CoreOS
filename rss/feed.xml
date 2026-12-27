@@ -126,9 +126,9 @@
     </item>
     <item>
       <title>[Payloads] Prosperomgr</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ProsperoMgr/v1.2.1/ProsperoMgr.elf</link>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ProsperoMgr/v1.2.2/ProsperoMgr.elf</link>
       <description>A Web-Based All-In-One homebrew manager for your PlayStation 5</description>
-      <pubDate>v1.2.1</pubDate>
+      <pubDate>v1.2.2</pubDate>
     </item>
     <item>
       <title>[Payloads] Nanodns V0.4A</title>
@@ -233,16 +233,16 @@
       <pubDate>v0.1</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.9.0-Beta</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf</link>
+      <title>[Payloads] Zftpd-Ps5-V1.8.1</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf</link>
       <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>v1.9.0-beta</pubDate>
+      <pubDate>v1.8.1</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-V1.9.0-Beta</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf</link>
+      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.8.1</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf</link>
       <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>v1.9.0-beta</pubDate>
+      <pubDate>v1.8.1</pubDate>
     </item>
     <item>
       <title>[Payloads] Elfldr V0.28</title>
@@ -281,10 +281,10 @@
       <pubDate>1.16.1-ng</pubDate>
     </item>
     <item>
-      <title>[Payloads] Ps5-Ezremote-Client V2.25</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-client/2.25/ps5-ezremote-client_v2.25.elf</link>
+      <title>[Payloads] Ps5-Ezremote-Client V2.26</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-client/2.26/ps5-ezremote-client_v2.26.elf</link>
       <description>Easy remote client application for PS5.</description>
-      <pubDate>2.25</pubDate>
+      <pubDate>2.26</pubDate>
     </item>
     <item>
       <title>[Payloads] Ps5-Ezremote-Server V1.13</title>
@@ -857,13 +857,13 @@
       <pubDate>zftpd</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-V1.8.1</title>
+      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.9.0-Beta</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>zftpd</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.8.1</title>
+      <title>[Payloads] Zftpd-Ps5-V1.9.0-Beta</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>zftpd</pubDate>

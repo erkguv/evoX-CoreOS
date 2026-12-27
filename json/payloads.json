@@ -202,12 +202,12 @@
     {
       "name": "Prosperomgr",
       "filename": "ProsperoMgr.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ProsperoMgr/v1.2.1/ProsperoMgr.elf",
-      "local_path": "payloads/ps5_hen_loader/ProsperoMgr/v1.2.1/ProsperoMgr.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ProsperoMgr/v1.2.2/ProsperoMgr.elf",
+      "local_path": "payloads/ps5_hen_loader/ProsperoMgr/v1.2.2/ProsperoMgr.elf",
       "description": "A Web-Based All-In-One homebrew manager for your PlayStation 5",
-      "version": "v1.2.1",
+      "version": "v1.2.2",
       "category": "PS5 HEN Loader",
-      "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b"
+      "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1"
     },
     {
       "name": "Nanodns V0.4A",
@@ -380,24 +380,24 @@
       "checksum": "e8c8e57bbda31b5d16d131797aac6f83b555cae8d439b1f475c952f3d9554eff"
     },
     {
-      "name": "Zftpd-Ps5-Zhttp-V1.9.0-Beta",
-      "filename": "zftpd-ps5-zhttp-v1.9.0-beta.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf",
-      "local_path": "payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf",
+      "name": "Zftpd-Ps5-V1.8.1",
+      "filename": "zftpd-ps5-v1.8.1.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.9.0-beta",
+      "version": "v1.8.1",
       "category": "PS5 Server",
-      "checksum": "902f46a9593dcd3ed3b2531ef192dc03b1d2aef8d810b68f424ba43104742382"
+      "checksum": "9765b248051c3a4a73f895cf651f8e71032b9ed1514ba3b1415e4b8b9b2d6418"
     },
     {
-      "name": "Zftpd-Ps5-V1.9.0-Beta",
-      "filename": "zftpd-ps5-v1.9.0-beta.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf",
-      "local_path": "payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf",
+      "name": "Zftpd-Ps5-Zhttp-V1.8.1",
+      "filename": "zftpd-ps5-zhttp-v1.8.1.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.9.0-beta",
+      "version": "v1.8.1",
       "category": "PS5 Server",
-      "checksum": "66ef0c05698533e80e0bff4e747d616c55ae6495d5324361431f9a9b27e570d9"
+      "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269"
     },
     {
       "name": "Elfldr V0.28",
@@ -460,12 +460,12 @@
       "checksum": "e3763a66c5a91bb90a7a90d00bed7e701aa94828fb42451eb1beb8c0dc4ee0f4"
     },
     {
-      "name": "Ps5-Ezremote-Client V2.25",
-      "filename": "ps5-ezremote-client_v2.25.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-client/2.25/ps5-ezremote-client_v2.25.elf",
-      "local_path": "payloads/ps5_server/ps5-ezremote-client/2.25/ps5-ezremote-client_v2.25.elf",
+      "name": "Ps5-Ezremote-Client V2.26",
+      "filename": "ps5-ezremote-client_v2.26.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-client/2.26/ps5-ezremote-client_v2.26.elf",
+      "local_path": "payloads/ps5_server/ps5-ezremote-client/2.26/ps5-ezremote-client_v2.26.elf",
       "description": "Easy remote client application for PS5.",
-      "version": "2.25",
+      "version": "2.26",
       "category": "PS5 Server",
       "checksum": "2ffcd67553caff030fe8121fce23e7c2ade6cffedea969765a9208d5028ca7a3"
     },
@@ -915,7 +915,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "f49efd88ceb24cd3bcd7b8b49fd8a5f3c936b6d70289ece9a7e80e625178b665"
+      "checksum": "71373a846565821447bcf30ba42dd1618b329fff69dcf23136a436cf14ad2ceb"
     },
     {
       "name": "Ps5-Custom-Tool-Manager- Vcustom",
@@ -1384,22 +1384,22 @@
       "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1"
     },
     {
-      "name": "Zftpd-Ps5-V1.8.1",
-      "filename": "zftpd-ps5-v1.8.1.elf",
+      "name": "Zftpd-Ps5-Zhttp-V1.9.0-Beta",
+      "filename": "zftpd-ps5-zhttp-v1.9.0-beta.elf",
       "url": "",
-      "local_path": "payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf",
       "description": "Récupéré depuis le stockage local (Interne / Fallback)",
       "version": "zftpd",
-      "checksum": "9765b248051c3a4a73f895cf651f8e71032b9ed1514ba3b1415e4b8b9b2d6418"
+      "checksum": "902f46a9593dcd3ed3b2531ef192dc03b1d2aef8d810b68f424ba43104742382"
     },
     {
-      "name": "Zftpd-Ps5-Zhttp-V1.8.1",
-      "filename": "zftpd-ps5-zhttp-v1.8.1.elf",
+      "name": "Zftpd-Ps5-V1.9.0-Beta",
+      "filename": "zftpd-ps5-v1.9.0-beta.elf",
       "url": "",
-      "local_path": "payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf",
       "description": "Récupéré depuis le stockage local (Interne / Fallback)",
       "version": "zftpd",
-      "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269"
+      "checksum": "66ef0c05698533e80e0bff4e747d616c55ae6495d5324361431f9a9b27e570d9"
     },
     {
       "name": "Zftpd-Ps5-V1.7.3",

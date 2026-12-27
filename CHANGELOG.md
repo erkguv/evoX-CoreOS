@@ -1,5 +1,14 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 27/12/2026 à 04:46
+* **PAYLOADS**
+  * `Prosperomgr` (v1.2.2) - *Mise à jour (Précédent: v1.2.1)*
+  * `Zftpd-Ps5-V1.8.1` (v1.8.1) - *Mise à jour (Précédent: zftpd)*
+  * `Zftpd-Ps5-Zhttp-V1.8.1` (v1.8.1) - *Mise à jour (Précédent: zftpd)*
+  * `Ps5-Ezremote-Client V2.26` (2.26) - *Nouveau*
+  * `Zftpd-Ps5-Zhttp-V1.9.0-Beta` (zftpd) - *Mise à jour (Précédent: v1.9.0-beta)*
+  * `Zftpd-Ps5-V1.9.0-Beta` (zftpd) - *Mise à jour (Précédent: v1.9.0-beta)*
+
 ## Build du 26/12/2026 à 21:36
 * **PAYLOADS**
   * `Bfpilot V0.5.2` (v0.5.2) - *Nouveau*

@@ -2,24 +2,24 @@
   "name": "PS5 Server",
   "payloads": [
     {
-      "name": "Zftpd-Ps5-Zhttp-V1.9.0-Beta",
-      "filename": "zftpd-ps5-zhttp-v1.9.0-beta.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf",
-      "local_path": "payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf",
+      "name": "Zftpd-Ps5-V1.8.1",
+      "filename": "zftpd-ps5-v1.8.1.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.9.0-beta",
+      "version": "v1.8.1",
       "category": "PS5 Server",
-      "checksum": "902f46a9593dcd3ed3b2531ef192dc03b1d2aef8d810b68f424ba43104742382"
+      "checksum": "9765b248051c3a4a73f895cf651f8e71032b9ed1514ba3b1415e4b8b9b2d6418"
     },
     {
-      "name": "Zftpd-Ps5-V1.9.0-Beta",
-      "filename": "zftpd-ps5-v1.9.0-beta.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf",
-      "local_path": "payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf",
+      "name": "Zftpd-Ps5-Zhttp-V1.8.1",
+      "filename": "zftpd-ps5-zhttp-v1.8.1.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.9.0-beta",
+      "version": "v1.8.1",
       "category": "PS5 Server",
-      "checksum": "66ef0c05698533e80e0bff4e747d616c55ae6495d5324361431f9a9b27e570d9"
+      "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269"
     },
     {
       "name": "Elfldr V0.28",
@@ -82,12 +82,12 @@
       "checksum": "e3763a66c5a91bb90a7a90d00bed7e701aa94828fb42451eb1beb8c0dc4ee0f4"
     },
     {
-      "name": "Ps5-Ezremote-Client V2.25",
-      "filename": "ps5-ezremote-client_v2.25.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-client/2.25/ps5-ezremote-client_v2.25.elf",
-      "local_path": "payloads/ps5_server/ps5-ezremote-client/2.25/ps5-ezremote-client_v2.25.elf",
+      "name": "Ps5-Ezremote-Client V2.26",
+      "filename": "ps5-ezremote-client_v2.26.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-client/2.26/ps5-ezremote-client_v2.26.elf",
+      "local_path": "payloads/ps5_server/ps5-ezremote-client/2.26/ps5-ezremote-client_v2.26.elf",
       "description": "Easy remote client application for PS5.",
-      "version": "2.25",
+      "version": "2.26",
       "category": "PS5 Server",
       "checksum": "2ffcd67553caff030fe8121fce23e7c2ade6cffedea969765a9208d5028ca7a3"
     },
