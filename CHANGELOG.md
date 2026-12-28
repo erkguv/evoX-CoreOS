@@ -1,5 +1,9 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 28/12/2026 à 05:10
+* **PAYLOADS**
+  * `Ps5-Linux-Loader V2.6` (v2.6) - *Nouveau*
+
 ## Build du 27/12/2026 à 22:02
 * **PAYLOADS**
   * `Ps5Debug-Ng V1.3.5` (1.3.5) - *Nouveau*

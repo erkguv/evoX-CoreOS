@@ -697,7 +697,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "403ea3783402232ba53b96d7572c8a84263de995f019e9f6c3657b648cd3cc25"
+      "checksum": "d6c0417215333acebce95e953606ecb80d06ed1f78387a8d5652cd5f1e6fa665"
     },
     {
       "name": "Snes9Xps5 V2.9",
@@ -1068,14 +1068,14 @@
       "checksum": "e8c8e57bbda31b5d16d131797aac6f83b555cae8d439b1f475c952f3d9554eff"
     },
     {
-      "name": "Ps5-Linux-Loader V2.5",
-      "filename": "ps5-linux-loader_v2.5.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_linux/ps5-linux-loader/v2.5/ps5-linux-loader_v2.5.elf",
-      "local_path": "payloads/ps5_linux/ps5-linux-loader/v2.5/ps5-linux-loader_v2.5.elf",
+      "name": "Ps5-Linux-Loader V2.6",
+      "filename": "ps5-linux-loader_v2.6.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_linux/ps5-linux-loader/v2.6/ps5-linux-loader_v2.6.elf",
+      "local_path": "payloads/ps5_linux/ps5-linux-loader/v2.6/ps5-linux-loader_v2.6.elf",
       "description": "Linux loader payload for the PS5.",
-      "version": "v2.5",
+      "version": "v2.6",
       "category": "PS5 Linux",
-      "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49"
+      "checksum": "914e5a52c95953eb760b468b4880bd58dfa81dbd3a619fdad16097ffc0cb4d36"
     },
     {
       "name": "Zftpd-Ps5-Zhttp-V1.8.0",
