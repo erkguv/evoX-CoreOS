@@ -2,14 +2,14 @@
   "name": "PS5 Emulator",
   "payloads": [
     {
-      "name": "Snes9Xps5 V2.12",
-      "filename": "snes9xPS5_v2.12.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_emulator/snes9xPS5/v2.12/snes9xPS5_v2.12.elf",
-      "local_path": "payloads/ps5_emulator/snes9xPS5/v2.12/snes9xPS5_v2.12.elf",
+      "name": "Snes9Xps5 V2.13",
+      "filename": "snes9xPS5_v2.13.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_emulator/snes9xPS5/v2.13/snes9xPS5_v2.13.elf",
+      "local_path": "payloads/ps5_emulator/snes9xPS5/v2.13/snes9xPS5_v2.13.elf",
       "description": "snes9x emulator",
-      "version": "v2.12",
+      "version": "v2.13",
       "category": "PS5 Emulator",
-      "checksum": "2a7143dfe4c8c4071a1e7e50c59e841c8ff68dc15e1342c92bcd2788be10cfd3"
+      "checksum": "be91f5431066e570108e900bb81e4abe57aa8ed9eb136087464db2c085127911"
     },
     {
       "name": "Genplusgxps5 V2.6.0",
