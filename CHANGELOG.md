@@ -1,5 +1,11 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 29/12/2026 à 14:45
+* **PAYLOADS**
+  * `Genplusgxps5 V2.6.0` (v2.6.0) - *Nouveau*
+  * `Onionhen V1.1.0` (v1.1.0) - *Nouveau*
+  * `Ps5-Date-Time-Sync V1.1.0` (v1.1.0) - *Nouveau*
+
 ## Build du 29/12/2026 à 01:41
 * **PAYLOADS**
   * `Webkit-Autoloader-Installer V0.9.1` (v0.9.1) - *Nouveau*

@@ -12,14 +12,14 @@
       "checksum": "2a7143dfe4c8c4071a1e7e50c59e841c8ff68dc15e1342c92bcd2788be10cfd3"
     },
     {
-      "name": "Genplusgxps5 V2.5.0",
-      "filename": "genplusgxPS5_v2.5.0.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.5.0/genplusgxPS5_v2.5.0.elf",
-      "local_path": "payloads/ps5_emulator/genplusgxPS5/v2.5.0/genplusgxPS5_v2.5.0.elf",
+      "name": "Genplusgxps5 V2.6.0",
+      "filename": "genplusgxPS5_v2.6.0.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.6.0/genplusgxPS5_v2.6.0.elf",
+      "local_path": "payloads/ps5_emulator/genplusgxPS5/v2.6.0/genplusgxPS5_v2.6.0.elf",
       "description": "Port of Genesis-Plus-GX for PS55",
-      "version": "v2.5.0",
+      "version": "v2.6.0",
       "category": "PS5 Emulator",
-      "checksum": "7ef2b73380d71346eb5221f7be6d21439a96cffcff9a1b947526b08c748d0ad4"
+      "checksum": "eb7dde5a7d629f2feb40f99965e7550b9f90d726dae69488dbddd42414c43fac"
     },
     {
       "name": "Ps5X360 V1.0.2",

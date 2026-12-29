@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.29-0141)
+### 🚀 Synthèse de la mise à jour (v2026.12.29-1445)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -91,7 +91,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `pad2c_v2.2.0.elf`
   * `AnyPad-PS5_v0.6.0.elf`
   * `snes9xPS5_v2.9.elf`
-  * `genplusgxPS5_v2.5.0.elf`
+  * `genplusgxPS5_v2.6.0.elf`
   * `PS5X360_v1.0.2.elf`
   * `ps5-romm_v1.5.1.elf`
   * `PHU-Sandbox.Exit_v1.0.elf`
@@ -116,7 +116,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PS5_Unified_Autoloader_v0.1.9-e026df9.elf`
   * `pldmgr_v0.6.7.elf`
   * `PIZZA-HEN_v2.00.elf`
-  * `onionHEN_v1.0.0-beta9.elf`
+  * `onionHEN_v1.1.0.elf`
   * `etaHEN-2.6B.bin`
   * `ProsperoMgr.elf`
   * `ChronicLoader-PS5-Payload_v0.1.elf`
@@ -124,7 +124,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PS-DiscordPresence_v0.01.elf`
   * `unrar-ps5_v1.4.0.elf`
   * `PS5-Power-Payloads-Project_v1.0.elf`
-  * `ps5-date-time-sync_v1.0.0.elf`
+  * `ps5-date-time-sync_v1.1.0.elf`
   * `FGG-Unpack_v0.1.elf`
   * `ps5-linux-loader_v2.6.elf`
   * `pkg-receiver_v1.2.9.elf`

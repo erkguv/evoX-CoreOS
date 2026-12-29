@@ -431,10 +431,10 @@
       <pubDate>snes9xPS5</pubDate>
     </item>
     <item>
-      <title>Genplusgxps5 V2.5.0</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.5.0/genplusgxPS5_v2.5.0.elf</link>
+      <title>Genplusgxps5 V2.6.0</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.6.0/genplusgxPS5_v2.6.0.elf</link>
       <description>Port of Genesis-Plus-GX for PS55</description>
-      <pubDate>v2.5.0</pubDate>
+      <pubDate>v2.6.0</pubDate>
     </item>
     <item>
       <title>Ps5X360 V1.0.2</title>
@@ -581,10 +581,10 @@
       <pubDate>v2.00</pubDate>
     </item>
     <item>
-      <title>Onionhen V1.0.0-Beta9</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>onionHEN</pubDate>
+      <title>Onionhen V1.1.0</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.1.0/onionHEN_v1.1.0.elf</link>
+      <description>An all-in-one HEN and Toolbox for PlayStation 5.</description>
+      <pubDate>v1.1.0</pubDate>
     </item>
     <item>
       <title>Etahen-2.6B</title>
@@ -629,10 +629,10 @@
       <pubDate>1.0</pubDate>
     </item>
     <item>
-      <title>Ps5-Date-Time-Sync V1.0.0</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_utility/ps5-date-time-sync/v1.0.0/ps5-date-time-sync_v1.0.0.elf</link>
+      <title>Ps5-Date-Time-Sync V1.1.0</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_utility/ps5-date-time-sync/v1.1.0/ps5-date-time-sync_v1.1.0.elf</link>
       <description>A lightweight, standalone PS5 payload that restores the console</description>
-      <pubDate>v1.0.0</pubDate>
+      <pubDate>v1.1.0</pubDate>
     </item>
     <item>
       <title>Fgg-Unpack V0.1</title>

@@ -697,7 +697,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "760113eb0b5d3e80f982aa2f1c848b11cb3e16ea4cb90f826bf593718be7a989"
+      "checksum": "634644af4317a2a2d477a7c4f1ed435f6c0d926536a948521b8769ff5f3eaacb"
     },
     {
       "name": "Snes9Xps5 V2.9",
@@ -709,14 +709,14 @@
       "checksum": "14d5147546ec26d54973fbad975d380539832834d8940e3806f902e2183b2779"
     },
     {
-      "name": "Genplusgxps5 V2.5.0",
-      "filename": "genplusgxPS5_v2.5.0.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.5.0/genplusgxPS5_v2.5.0.elf",
-      "local_path": "payloads/ps5_emulator/genplusgxPS5/v2.5.0/genplusgxPS5_v2.5.0.elf",
+      "name": "Genplusgxps5 V2.6.0",
+      "filename": "genplusgxPS5_v2.6.0.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.6.0/genplusgxPS5_v2.6.0.elf",
+      "local_path": "payloads/ps5_emulator/genplusgxPS5/v2.6.0/genplusgxPS5_v2.6.0.elf",
       "description": "Port of Genesis-Plus-GX for PS55",
-      "version": "v2.5.0",
+      "version": "v2.6.0",
       "category": "PS5 Emulator",
-      "checksum": "7ef2b73380d71346eb5221f7be6d21439a96cffcff9a1b947526b08c748d0ad4"
+      "checksum": "eb7dde5a7d629f2feb40f99965e7550b9f90d726dae69488dbddd42414c43fac"
     },
     {
       "name": "Ps5X360 V1.0.2",
@@ -959,13 +959,14 @@
       "checksum": "8535d399612d61c50a528b2ae416f2fc3ccfb7480296df99c17302583fb3e345"
     },
     {
-      "name": "Onionhen V1.0.0-Beta9",
-      "filename": "onionHEN_v1.0.0-beta9.elf",
-      "url": "",
-      "local_path": "payloads/ps5_hen_loader/onionHEN/v1.0.0-beta9/onionHEN_v1.0.0-beta9.elf",
-      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
-      "version": "onionHEN",
-      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515"
+      "name": "Onionhen V1.1.0",
+      "filename": "onionHEN_v1.1.0.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.1.0/onionHEN_v1.1.0.elf",
+      "local_path": "payloads/ps5_hen_loader/onionHEN/v1.1.0/onionHEN_v1.1.0.elf",
+      "description": "An all-in-one HEN and Toolbox for PlayStation 5.",
+      "version": "v1.1.0",
+      "category": "PS5 HEN Loader",
+      "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67"
     },
     {
       "name": "Etahen-2.6B",
@@ -1038,14 +1039,14 @@
       "checksum": "1a36a01c92cd73fc89645ce73e3f33c71979b5b677c92b6f4c26d269e3f9a2c1"
     },
     {
-      "name": "Ps5-Date-Time-Sync V1.0.0",
-      "filename": "ps5-date-time-sync_v1.0.0.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_utility/ps5-date-time-sync/v1.0.0/ps5-date-time-sync_v1.0.0.elf",
-      "local_path": "payloads/ps5_utility/ps5-date-time-sync/v1.0.0/ps5-date-time-sync_v1.0.0.elf",
+      "name": "Ps5-Date-Time-Sync V1.1.0",
+      "filename": "ps5-date-time-sync_v1.1.0.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_utility/ps5-date-time-sync/v1.1.0/ps5-date-time-sync_v1.1.0.elf",
+      "local_path": "payloads/ps5_utility/ps5-date-time-sync/v1.1.0/ps5-date-time-sync_v1.1.0.elf",
       "description": "A lightweight, standalone PS5 payload that restores the console",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "category": "PS5 Utility",
-      "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849"
+      "checksum": "c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357"
     },
     {
       "name": "Fgg-Unpack V0.1",
