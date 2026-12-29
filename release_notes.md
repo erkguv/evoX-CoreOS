@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.28-1550)
+### 🚀 Synthèse de la mise à jour (v2026.12.29-0141)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -50,7 +50,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ps5shopappkg-dpi.elf`
   * `ps5library-agent.elf`
   * `orbit_store.elf`
-  * `webkit-autoloader-installer_v0.9.0.elf`
+  * `webkit-autoloader-installer_v0.9.1.elf`
   * `Host-PSM-pooP2JB-v1.2.0-instala-onionhen_v1.2.0.elf`
   * `Host-PSM-pooP2JB-v1.2.0-instala-onionhen-en_v1.2.0.elf`
   * `Host-PSM-pooP2JB-v1.2.0-instala-pldmgr_v1.2.0.elf`
@@ -91,12 +91,11 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `pad2c_v2.2.0.elf`
   * `AnyPad-PS5_v0.6.0.elf`
   * `snes9xPS5_v2.9.elf`
-  * `genplusgxPS5_v2.4.0.elf`
+  * `genplusgxPS5_v2.5.0.elf`
   * `PS5X360_v1.0.2.elf`
   * `ps5-romm_v1.5.1.elf`
   * `PHU-Sandbox.Exit_v1.0.elf`
-  * `pkg-manager_v1.5.1.elf`
-  * `pkg-receiver_v1.2.9.elf`
+  * `pkg-manager_v1.5.2.elf`
   * `ps5-fan-control_v0.3.elf`
   * `fan_target_75c_v0.1.elf`
   * `fan_target_85c_v0.1.elf`
@@ -114,8 +113,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `wfm-7zip-helper.elf`
   * `PS5-File-Explorer_vfile-explorer-v0.2.1.elf`
   * `etaHEN_v2.5B.bin`
-  * `PS5_Unified_Autoloader_v0.1.8-eb06156.elf`
-  * `pldmgr_v0.6.6.elf`
+  * `PS5_Unified_Autoloader_v0.1.9-e026df9.elf`
+  * `pldmgr_v0.6.7.elf`
   * `PIZZA-HEN_v2.00.elf`
   * `onionHEN_v1.0.0-beta9.elf`
   * `etaHEN-2.6B.bin`
@@ -128,6 +127,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ps5-date-time-sync_v1.0.0.elf`
   * `FGG-Unpack_v0.1.elf`
   * `ps5-linux-loader_v2.6.elf`
+  * `pkg-receiver_v1.2.9.elf`
   * `zftpd-ps5-zhttp-v1.8.0.elf`
   * `zftpd-ps5-v1.8.0.elf`
   * `zftpd-ps5-v1.7.1.elf`

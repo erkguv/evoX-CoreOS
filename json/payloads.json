@@ -301,14 +301,14 @@
       "checksum": "4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99"
     },
     {
-      "name": "Webkit-Autoloader-Installer V0.9.0",
-      "filename": "webkit-autoloader-installer_v0.9.0.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/ps5-webkit-autoloader/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
-      "local_path": "payloads/ps5-webkit-autoloader/ps5-webkit-autoloader/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
+      "name": "Webkit-Autoloader-Installer V0.9.1",
+      "filename": "webkit-autoloader-installer_v0.9.1.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/ps5-webkit-autoloader/v0.9.1/webkit-autoloader-installer_v0.9.1.elf",
+      "local_path": "payloads/ps5-webkit-autoloader/ps5-webkit-autoloader/v0.9.1/webkit-autoloader-installer_v0.9.1.elf",
       "description": "Installs WebKit Autoloader on homescreen for firmwares 9.00-12.00.",
-      "version": "v0.9.0",
+      "version": "v0.9.1",
       "category": "Ps5-Webkit-Autoloader",
-      "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe"
+      "checksum": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904"
     },
     {
       "name": "Host-Psm-Poop2Jb-V1.2.0-Instala-Onionhen V1.2.0",
@@ -697,7 +697,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "84fe15f3312956c371a105f975b5b434f78d12942b95f602614467c98954f621"
+      "checksum": "760113eb0b5d3e80f982aa2f1c848b11cb3e16ea4cb90f826bf593718be7a989"
     },
     {
       "name": "Snes9Xps5 V2.9",
@@ -709,14 +709,14 @@
       "checksum": "14d5147546ec26d54973fbad975d380539832834d8940e3806f902e2183b2779"
     },
     {
-      "name": "Genplusgxps5 V2.4.0",
-      "filename": "genplusgxPS5_v2.4.0.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.4.0/genplusgxPS5_v2.4.0.elf",
-      "local_path": "payloads/ps5_emulator/genplusgxPS5/v2.4.0/genplusgxPS5_v2.4.0.elf",
+      "name": "Genplusgxps5 V2.5.0",
+      "filename": "genplusgxPS5_v2.5.0.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.5.0/genplusgxPS5_v2.5.0.elf",
+      "local_path": "payloads/ps5_emulator/genplusgxPS5/v2.5.0/genplusgxPS5_v2.5.0.elf",
       "description": "Port of Genesis-Plus-GX for PS55",
-      "version": "v2.4.0",
+      "version": "v2.5.0",
       "category": "PS5 Emulator",
-      "checksum": "8185b699af0d5b09c73004f925f9372e8ab71d21b5c8e4b0dfe987018ff9c96d"
+      "checksum": "7ef2b73380d71346eb5221f7be6d21439a96cffcff9a1b947526b08c748d0ad4"
     },
     {
       "name": "Ps5X360 V1.0.2",
@@ -749,24 +749,14 @@
       "checksum": "228462a0f7fc9f40f9ae7460feaf5516ab5a36f1fb6d912664e7d1f289ad204e"
     },
     {
-      "name": "Pkg-Manager V1.5.1",
-      "filename": "pkg-manager_v1.5.1.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_pkg_tool/ps5-pkg-manager/v1.5.1/pkg-manager_v1.5.1.elf",
-      "local_path": "payloads/ps5_pkg_tool/ps5-pkg-manager/v1.5.1/pkg-manager_v1.5.1.elf",
+      "name": "Pkg-Manager V1.5.2",
+      "filename": "pkg-manager_v1.5.2.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_pkg_tool/ps5-pkg-manager/v1.5.2/pkg-manager_v1.5.2.elf",
+      "local_path": "payloads/ps5_pkg_tool/ps5-pkg-manager/v1.5.2/pkg-manager_v1.5.2.elf",
       "description": "A clean and intuitive package manager for PlayStation 5",
-      "version": "v1.5.1",
+      "version": "v1.5.2",
       "category": "PS5 Pkg Tool",
-      "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca"
-    },
-    {
-      "name": "Pkg-Receiver V1.2.9",
-      "filename": "pkg-receiver_v1.2.9.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_pkg_tool/pkg-receiver/v1.2.9/pkg-receiver_v1.2.9.elf",
-      "local_path": "payloads/ps5_pkg_tool/pkg-receiver/v1.2.9/pkg-receiver_v1.2.9.elf",
-      "description": "A package manager for PlayStation 5 need PkgSender android app or windows app",
-      "version": "v1.2.9",
-      "category": "PS5 Pkg Tool",
-      "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7"
+      "checksum": "ca0917b574e5ddf9bfc9569e4bbda982486bcb143dd3a0574daa859b555e67d4"
     },
     {
       "name": "Ps5-Fan-Control V0.3",
@@ -939,24 +929,24 @@
       "checksum": "4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e"
     },
     {
-      "name": "Ps5 Unified Autoloader V0.1.8-Eb06156",
-      "filename": "PS5_Unified_Autoloader_v0.1.8-eb06156.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.8-eb06156/PS5_Unified_Autoloader_v0.1.8-eb06156.elf",
-      "local_path": "payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.8-eb06156/PS5_Unified_Autoloader_v0.1.8-eb06156.elf",
+      "name": "Ps5 Unified Autoloader V0.1.9-E026Df9",
+      "filename": "PS5_Unified_Autoloader_v0.1.9-e026df9.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.9-e026df9/PS5_Unified_Autoloader_v0.1.9-e026df9.elf",
+      "local_path": "payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.9-e026df9/PS5_Unified_Autoloader_v0.1.9-e026df9.elf",
       "description": "Chargeur universel de payloads permettant de lancer automatiquement vos outils favoris au démarrage de l",
-      "version": "v0.1.8-eb06156",
+      "version": "v0.1.9-e026df9",
       "category": "PS5 HEN Loader",
-      "checksum": "6396e3d4fd18c25dc2172b3550e6ff3dcd625f800b95295bf0b827a09c7069a1"
+      "checksum": "3fccf9a57b2607950806f3c28da5e03eb91e6904e150fa49266e5ac052d4f024"
     },
     {
-      "name": "Pldmgr V0.6.6",
-      "filename": "pldmgr_v0.6.6.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.6/pldmgr_v0.6.6.elf",
-      "local_path": "payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.6/pldmgr_v0.6.6.elf",
+      "name": "Pldmgr V0.6.7",
+      "filename": "pldmgr_v0.6.7.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.7/pldmgr_v0.6.7.elf",
+      "local_path": "payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.7/pldmgr_v0.6.7.elf",
       "description": "Interface d",
-      "version": "v0.6.6",
+      "version": "v0.6.7",
       "category": "PS5 HEN Loader",
-      "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43"
+      "checksum": "08a7d721f2f266f292cbb13d64d6b1e21f671b75e8d7c87b2cb098e9ccb844fb"
     },
     {
       "name": "Pizza-Hen V2.00",
@@ -1076,6 +1066,15 @@
       "version": "v2.6",
       "category": "PS5 Linux",
       "checksum": "914e5a52c95953eb760b468b4880bd58dfa81dbd3a619fdad16097ffc0cb4d36"
+    },
+    {
+      "name": "Pkg-Receiver V1.2.9",
+      "filename": "pkg-receiver_v1.2.9.elf",
+      "url": "",
+      "local_path": "payloads/ps5_pkg_tool/pkg-receiver/v1.2.9/pkg-receiver_v1.2.9.elf",
+      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+      "version": "pkg-receiver",
+      "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7"
     },
     {
       "name": "Zftpd-Ps5-Zhttp-V1.8.0",

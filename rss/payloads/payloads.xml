@@ -185,10 +185,10 @@
       <pubDate>v1.9.7</pubDate>
     </item>
     <item>
-      <title>Webkit-Autoloader-Installer V0.9.0</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/ps5-webkit-autoloader/v0.9.0/webkit-autoloader-installer_v0.9.0.elf</link>
+      <title>Webkit-Autoloader-Installer V0.9.1</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/ps5-webkit-autoloader/v0.9.1/webkit-autoloader-installer_v0.9.1.elf</link>
       <description>Installs WebKit Autoloader on homescreen for firmwares 9.00-12.00.</description>
-      <pubDate>v0.9.0</pubDate>
+      <pubDate>v0.9.1</pubDate>
     </item>
     <item>
       <title>Host-Psm-Poop2Jb-V1.2.0-Instala-Onionhen V1.2.0</title>
@@ -431,10 +431,10 @@
       <pubDate>snes9xPS5</pubDate>
     </item>
     <item>
-      <title>Genplusgxps5 V2.4.0</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.4.0/genplusgxPS5_v2.4.0.elf</link>
+      <title>Genplusgxps5 V2.5.0</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.5.0/genplusgxPS5_v2.5.0.elf</link>
       <description>Port of Genesis-Plus-GX for PS55</description>
-      <pubDate>v2.4.0</pubDate>
+      <pubDate>v2.5.0</pubDate>
     </item>
     <item>
       <title>Ps5X360 V1.0.2</title>
@@ -455,16 +455,10 @@
       <pubDate>Source-Fixe</pubDate>
     </item>
     <item>
-      <title>Pkg-Manager V1.5.1</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_pkg_tool/ps5-pkg-manager/v1.5.1/pkg-manager_v1.5.1.elf</link>
+      <title>Pkg-Manager V1.5.2</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_pkg_tool/ps5-pkg-manager/v1.5.2/pkg-manager_v1.5.2.elf</link>
       <description>A clean and intuitive package manager for PlayStation 5</description>
-      <pubDate>v1.5.1</pubDate>
-    </item>
-    <item>
-      <title>Pkg-Receiver V1.2.9</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_pkg_tool/pkg-receiver/v1.2.9/pkg-receiver_v1.2.9.elf</link>
-      <description>A package manager for PlayStation 5 need PkgSender android app or windows app</description>
-      <pubDate>v1.2.9</pubDate>
+      <pubDate>v1.5.2</pubDate>
     </item>
     <item>
       <title>Ps5-Fan-Control V0.3</title>
@@ -569,16 +563,16 @@
       <pubDate>2.5B</pubDate>
     </item>
     <item>
-      <title>Ps5 Unified Autoloader V0.1.8-Eb06156</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.8-eb06156/PS5_Unified_Autoloader_v0.1.8-eb06156.elf</link>
+      <title>Ps5 Unified Autoloader V0.1.9-E026Df9</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.9-e026df9/PS5_Unified_Autoloader_v0.1.9-e026df9.elf</link>
       <description>Chargeur universel de payloads permettant de lancer automatiquement vos outils favoris au démarrage de l</description>
-      <pubDate>v0.1.8-eb06156</pubDate>
+      <pubDate>v0.1.9-e026df9</pubDate>
     </item>
     <item>
-      <title>Pldmgr V0.6.6</title>
-      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.6/pldmgr_v0.6.6.elf</link>
+      <title>Pldmgr V0.6.7</title>
+      <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.7/pldmgr_v0.6.7.elf</link>
       <description>Interface d</description>
-      <pubDate>v0.6.6</pubDate>
+      <pubDate>v0.6.7</pubDate>
     </item>
     <item>
       <title>Pizza-Hen V2.00</title>
@@ -651,6 +645,12 @@
       <link>https://erkguv.github.io/evoX-CoreOS/payloads/ps5_linux/ps5-linux-loader/v2.6/ps5-linux-loader_v2.6.elf</link>
       <description>Linux loader payload for the PS5.</description>
       <pubDate>v2.6</pubDate>
+    </item>
+    <item>
+      <title>Pkg-Receiver V1.2.9</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>pkg-receiver</pubDate>
     </item>
     <item>
       <title>Zftpd-Ps5-Zhttp-V1.8.0</title>

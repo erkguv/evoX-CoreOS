@@ -1,5 +1,14 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 29/12/2026 à 01:41
+* **PAYLOADS**
+  * `Webkit-Autoloader-Installer V0.9.1` (v0.9.1) - *Nouveau*
+  * `Genplusgxps5 V2.5.0` (v2.5.0) - *Nouveau*
+  * `Pkg-Manager V1.5.2` (v1.5.2) - *Nouveau*
+  * `Ps5 Unified Autoloader V0.1.9-E026Df9` (v0.1.9-e026df9) - *Nouveau*
+  * `Pldmgr V0.6.7` (v0.6.7) - *Nouveau*
+  * `Pkg-Receiver V1.2.9` (pkg-receiver) - *Mise à jour (Précédent: v1.2.9)*
+
 ## Build du 28/12/2026 à 05:10
 * **PAYLOADS**
   * `Ps5-Linux-Loader V2.6` (v2.6) - *Nouveau*
