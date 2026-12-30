@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-29T23:17:39.774418",
+    "updated_at": "2026-12-30T05:22:16.374482",
     "packs": [
         {
             "filename": "PS5_apps_aio_latest.zip",
@@ -21,8 +21,8 @@
             "filename": "PS5_payloads_aio_latest.zip",
             "display_name": "PS5 PAYLOADS AIO",
             "pack_type": "payloads",
-            "size_bytes": 437569440,
-            "size_mb": 417.3,
+            "size_bytes": 437318524,
+            "size_mb": 417.06,
             "url": "https://github.com/erkguv/evoX-CoreOS/releases/download/latest/PS5_payloads_aio_latest.zip"
         },
         {
@@ -45,8 +45,8 @@
             "filename": "PS5_ultimate_pack_part1_latest.zip",
             "display_name": "PS5 ULTIMATE PACK PART1",
             "pack_type": "ultimate",
-            "size_bytes": 968142716,
-            "size_mb": 923.29,
+            "size_bytes": 967891800,
+            "size_mb": 923.05,
             "url": "https://github.com/erkguv/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part1_latest.zip"
         },
         {
