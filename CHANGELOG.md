@@ -1,5 +1,11 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 30/12/2026 à 23:45
+* **PAYLOADS**
+  * `Web-File-Mgr-V1.19` (v1.19) - *Nouveau*
+  * `Wfm-7Zip-Helper` (v1.19) - *Mise à jour (Précédent: v1.18)*
+  * `Web-File-Mgr-V1.18` (ps5-web-file-manager) - *Mise à jour (Précédent: v1.18)*
+
 ## Build du 30/12/2026 à 13:52
 * **PAYLOADS**
   * `Zftpd-Ps5-V1.9.0` (v1.9.0) - *Nouveau*

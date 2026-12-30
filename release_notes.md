@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.30-1352)
+### 🚀 Synthèse de la mise à jour (v2026.12.30-2345)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -110,7 +110,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `kstuff-a53_SoNic_vkstuffbackport.elf`
   * `BFpilot_v0.5.2.elf`
   * `lapy_jb_daemon.elf`
-  * `web-file-mgr-v1.18.elf`
+  * `web-file-mgr-v1.19.elf`
   * `wfm-7zip-helper.elf`
   * `PS5-File-Explorer_vfile-explorer-v0.2.1.elf`
   * `etaHEN_v2.5B.bin`
@@ -156,6 +156,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `web-file-mgr-v1.12.elf`
   * `web-file-mgr-v1.15b.elf`
   * `web-file-mgr-v1.13-rc1.elf`
+  * `web-file-mgr-v1.18.elf`
   * `web-file-mgr-v1.11.elf`
   * `web-file-mgr_v1.9.elf`
   * `web-file-mgr-v1.9.elf`
