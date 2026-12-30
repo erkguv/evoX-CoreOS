@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-30T05:22:16.374482",
+    "updated_at": "2026-12-30T13:52:01.048030",
     "packs": [
         {
             "filename": "PS5_apps_aio_latest.zip",
@@ -21,8 +21,8 @@
             "filename": "PS5_payloads_aio_latest.zip",
             "display_name": "PS5 PAYLOADS AIO",
             "pack_type": "payloads",
-            "size_bytes": 437318524,
-            "size_mb": 417.06,
+            "size_bytes": 444208587,
+            "size_mb": 423.63,
             "url": "https://github.com/erkguv/evoX-CoreOS/releases/download/latest/PS5_payloads_aio_latest.zip"
         },
         {
@@ -45,25 +45,33 @@
             "filename": "PS5_ultimate_pack_part1_latest.zip",
             "display_name": "PS5 ULTIMATE PACK PART1",
             "pack_type": "ultimate",
-            "size_bytes": 967891800,
-            "size_mb": 923.05,
+            "size_bytes": 875686288,
+            "size_mb": 835.12,
             "url": "https://github.com/erkguv/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part1_latest.zip"
         },
         {
             "filename": "PS5_ultimate_pack_part2_latest.zip",
             "display_name": "PS5 ULTIMATE PACK PART2",
             "pack_type": "ultimate",
-            "size_bytes": 1388528543,
-            "size_mb": 1324.2,
+            "size_bytes": 865202312,
+            "size_mb": 825.12,
             "url": "https://github.com/erkguv/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part2_latest.zip"
         },
         {
             "filename": "PS5_ultimate_pack_part3_latest.zip",
             "display_name": "PS5 ULTIMATE PACK PART3",
             "pack_type": "ultimate",
-            "size_bytes": 1178118402,
-            "size_mb": 1123.54,
+            "size_bytes": 1420798453,
+            "size_mb": 1354.98,
             "url": "https://github.com/erkguv/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part3_latest.zip"
+        },
+        {
+            "filename": "PS5_ultimate_pack_part4_latest.zip",
+            "display_name": "PS5 ULTIMATE PACK PART4",
+            "pack_type": "ultimate",
+            "size_bytes": 379741777,
+            "size_mb": 362.15,
+            "url": "https://github.com/erkguv/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part4_latest.zip"
         }
     ]
 }
