@@ -1,5 +1,10 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 31/12/2026 à 23:20
+* **PAYLOADS**
+  * `Websrv V0.34` (v0.34) - *Nouveau*
+  * `Etahen V3.0B` (3.0B) - *Nouveau*
+
 ## Build du 30/12/2026 à 23:45
 * **PAYLOADS**
   * `Web-File-Mgr-V1.19` (v1.19) - *Nouveau*
