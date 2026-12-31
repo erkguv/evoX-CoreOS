@@ -2,16 +2,6 @@
   "name": "PS5 Server",
   "payloads": [
     {
-      "name": "Zftpd-Ps5-V1.9.0",
-      "filename": "zftpd-ps5-v1.9.0.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0/zftpd-ps5-v1.9.0.elf",
-      "local_path": "payloads/ps5_server/zftpd/v1.9.0/zftpd-ps5-v1.9.0.elf",
-      "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.9.0",
-      "category": "PS5 Server",
-      "checksum": "17a245b6ef85bfcc887c177869f556cba8c0c0fdaf78792c480b4fce81b3e686"
-    },
-    {
       "name": "Zftpd-Ps5-Zhttp-V1.9.0",
       "filename": "zftpd-ps5-zhttp-v1.9.0.elf",
       "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0/zftpd-ps5-zhttp-v1.9.0.elf",
@@ -20,6 +10,16 @@
       "version": "v1.9.0",
       "category": "PS5 Server",
       "checksum": "cbe0ad8fcfa1d3a1c62d73e27e63e35edb7fbf54a13ee38b37870f96f3ebf5b7"
+    },
+    {
+      "name": "Zftpd-Ps5-V1.9.0",
+      "filename": "zftpd-ps5-v1.9.0.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0/zftpd-ps5-v1.9.0.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.9.0/zftpd-ps5-v1.9.0.elf",
+      "description": "FTP server payload for PS5. Port: 21",
+      "version": "v1.9.0",
+      "category": "PS5 Server",
+      "checksum": "17a245b6ef85bfcc887c177869f556cba8c0c0fdaf78792c480b4fce81b3e686"
     },
     {
       "name": "Elfldr V0.28",
@@ -39,17 +39,7 @@
       "description": "FTP server background daemon. Port: 21",
       "version": "v0.23",
       "category": "PS5 Server",
-      "checksum": "c8d81fdbc075f45470363a50d2e6be0be63f1ebb862efebbeb9be671d2ac6330"
-    },
-    {
-      "name": "Websrv V0.34",
-      "filename": "websrv_v0.34.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/websrv/v0.34/websrv_v0.34.elf",
-      "local_path": "payloads/ps5_server/websrv/v0.34/websrv_v0.34.elf",
-      "description": "HTTP Web server payload. Port: 8080",
-      "version": "v0.34",
-      "category": "PS5 Server",
-      "checksum": "54730c867c6e1148536fdcb370e63a7762d989ea87b62488ad4caff64d43f263"
+      "checksum": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9"
     },
     {
       "name": "Gdbsrv V0.9",
@@ -69,7 +59,7 @@
       "description": "Kernel log server daemon. Port: 3232",
       "version": "v0.9",
       "category": "PS5 Server",
-      "checksum": "e828ec144231f81547cb58bc7d2c396fa984be0c2295f31364b58017816dcceb"
+      "checksum": "7e89c33eb90d44ea4644b80c56c29084d93faf415a9d64f1397a58ac7ca752d8"
     },
     {
       "name": "Ftpsrv Drakmor V1.16.1-Ng",
@@ -79,7 +69,7 @@
       "description": "Drakmor",
       "version": "1.16.1-ng",
       "category": "PS5 Server",
-      "checksum": "69f7cecb38c4b820884ecea146c779ef84a8ef9cc4334daafad6e9880c85d5b2"
+      "checksum": "e3763a66c5a91bb90a7a90d00bed7e701aa94828fb42451eb1beb8c0dc4ee0f4"
     },
     {
       "name": "Ps5-Ezremote-Client V2.26",
