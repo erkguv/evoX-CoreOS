@@ -39,7 +39,7 @@
       "description": "FTP server background daemon. Port: 21",
       "version": "v0.23",
       "category": "PS5 Server",
-      "checksum": "c8d81fdbc075f45470363a50d2e6be0be63f1ebb862efebbeb9be671d2ac6330"
+      "checksum": "50f413e2b5f35958fefec315a210fa39ee6f64bcc3f82f2c7568fd82fc889888"
     },
     {
       "name": "Websrv V0.34",
@@ -59,7 +59,7 @@
       "description": "GDB Debugger server payload. Port: 1234",
       "version": "v0.9",
       "category": "PS5 Server",
-      "checksum": "fc91ea233cdbb47acd8087b93d557d9f8a663d0f47cb75908a05a024d07e7efb"
+      "checksum": "80952d75f423768b95385f0944e5a5c2f417dcc10c22c1bb6516a923ad8894e5"
     },
     {
       "name": "Klogsrv V0.9",
@@ -102,14 +102,14 @@
       "checksum": "0563ed163a921dd9d2fe8bb5e12ab60c28f9175cc1cb2f718a389213cecca807"
     },
     {
-      "name": "Ps5Upload V14.0.22",
-      "filename": "ps5upload_v14.0.22.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ps5upload/v14.0.22/ps5upload_v14.0.22.elf",
-      "local_path": "payloads/ps5_server/ps5upload/v14.0.22/ps5upload_v14.0.22.elf",
+      "name": "Ps5Upload V14.0.23",
+      "filename": "ps5upload_v14.0.23.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_server/ps5upload/v14.0.23/ps5upload_v14.0.23.elf",
+      "local_path": "payloads/ps5_server/ps5upload/v14.0.23/ps5upload_v14.0.23.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v14.0.22",
+      "version": "v14.0.23",
       "category": "PS5 Server",
-      "checksum": "f86e3c8f85964f105003bba343457b43890cb2ed99760a65c52ebf49049a49cb"
+      "checksum": "2cc487c0492fe9c7d3a7ec2a248316f24e576c56d82c7159fcd8e1c21bcf0fae"
     },
     {
       "name": "Airpsx V0.19",

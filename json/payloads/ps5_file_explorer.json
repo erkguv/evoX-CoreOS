@@ -22,16 +22,6 @@
       "checksum": "e8230ac4597b8f0388e75d7515ad1a2e251c4589cc3b8d56a483ffae73627eed"
     },
     {
-      "name": "Web-File-Mgr-V1.19",
-      "filename": "web-file-mgr-v1.19.elf",
-      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.19/web-file-mgr-v1.19.elf",
-      "local_path": "payloads/ps5_file_explorer/ps5-web-file-manager/v1.19/web-file-mgr-v1.19.elf",
-      "description": "PS5 Web File Manager http://your-ps5-ip:8888.",
-      "version": "v1.19",
-      "category": "PS5 File Explorer",
-      "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c"
-    },
-    {
       "name": "Wfm-7Zip-Helper",
       "filename": "wfm-7zip-helper.elf",
       "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.19/wfm-7zip-helper.elf",
@@ -40,6 +30,16 @@
       "version": "v1.19",
       "category": "PS5 File Explorer",
       "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e"
+    },
+    {
+      "name": "Web-File-Mgr-V1.19",
+      "filename": "web-file-mgr-v1.19.elf",
+      "url": "https://erkguv.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.19/web-file-mgr-v1.19.elf",
+      "local_path": "payloads/ps5_file_explorer/ps5-web-file-manager/v1.19/web-file-mgr-v1.19.elf",
+      "description": "PS5 Web File Manager http://your-ps5-ip:8888.",
+      "version": "v1.19",
+      "category": "PS5 File Explorer",
+      "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c"
     },
     {
       "name": "Ps5-File-Explorer Vfile-Explorer-V0.2.1",
