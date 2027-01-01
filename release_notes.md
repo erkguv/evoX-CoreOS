@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2027.01.01-0545)
+### 🚀 Synthèse de la mise à jour (v2027.01.01-1445)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
