@@ -1056,7 +1056,7 @@
             "description": "Connect your Bluetooth controllers to your PS5 console.",
             "version": "Source-Fixe",
             "category": "PS5 Pad Utility",
-            "checksum": "7f664ebe0b48684d4060299343cb7ff40f8ba41165d648b98bb9abded47cd8b1"
+            "checksum": "b030a8140ecfb87a64faad19f89f0089663955f3ac7bbc19a0497711aaecda15"
         },
         {
             "name": "Pkg-Manager V1.5.2",
